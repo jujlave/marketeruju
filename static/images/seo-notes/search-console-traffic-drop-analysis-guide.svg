@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="검색 트래픽 하락 분석: 지표 비교와 원인 점검">
+  <rect width="1600" height="900" fill="#f8f8f5"/>
+  <path d="M180 160h1240" fill="none" stroke="#7678ee" stroke-width="5"/>
+  <g fill="none" stroke="#343595" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M280 270v310h600M340 330l130 40 130-35 130 120 100 45"/>
+    <path d="M340 490l130-20 130 25 130-50 100 5" stroke="#7678ee" stroke-dasharray="10 14"/>
+    <circle cx="1100" cy="395" r="100"/>
+    <path d="m1172 467 110 110M1050 395h100m-50-50v100"/>
+  </g>
+  <text x="180" y="750" fill="#343595" font-family="Menlo, Consolas, monospace" font-size="34" letter-spacing="10">SEARCH PERFORMANCE</text>
+  <text x="180" y="815" fill="#07070a" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800">Diagnose Traffic Drops</text>
+</svg>

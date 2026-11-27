@@ -10,6 +10,7 @@ aliases:
   - "/blog/seo-notes/seo-basic-checklist/"
   - "/blog/seo-notes/seo-basic-checklist-core-items/"
 date: "2026-01-22"
+lastmod: "2026-11-27"
 draft: false
 type: "blog"
 categories: ["seo-note"]
@@ -50,6 +51,8 @@ cover:
 
 <h3>메타 디스크립션은 내용을 설명하고 있는가?</h3>
 <p>디스크립션은 직접적인 순위 요소는 아니지만, 클릭률에 영향을 줍니다. 페이지 내용을 요약하는 문장인지 점검하는 것이 좋습니다.</p>
+
+<p>실제 문구를 다듬을 때는 <a href="/blog/seo-title-meta-description-ctr-guide/">제목·메타디스크립션 작성 예시와 CTR 비교 기준</a>을 참고할 수 있습니다. 입력한 설명문과 검색 결과에 표시되는 문구가 항상 같지는 않다는 점도 함께 확인합니다.</p>
 
 <h3>URL 구조가 간결하고 의미가 분명한가?</h3>
 <p>불필요한 파라미터나 의미 없는 숫자 대신, 콘텐츠 주제를 직관적으로 드러내는 URL 구조가 바람직합니다.</p>

@@ -7,6 +7,7 @@ aliases:
   - "/blog/seo-note/seo-content-writing-search-intent-guide/"
   - "/blog/seo-notes/seo-content-writing-search-intent-guide/"
 date: "2026-01-22"
+lastmod: "2026-11-27"
 draft: false
 type: "blog"
 categories: ["seo-note"]
@@ -64,6 +65,8 @@ cover:
 
 <h3>H1은 페이지의 질문이다</h3>
 <p>H1은 페이지 전체가 답하려는 가장 큰 질문입니다. 키워드를 억지로 나열하기보다, 사용자가 실제로 검색할 법한 문장 형태가 적합합니다.</p>
+
+<p>검색 결과에서 이 질문을 어떻게 전달할지 정할 때는 <a href="/blog/seo-title-meta-description-ctr-guide/">SEO 제목과 메타디스크립션 개선 방법</a>을 함께 확인할 수 있습니다. 제목 태그와 H1, 본문이 같은 범위를 설명하는지 점검하는 단계입니다.</p>
 
 <h3>H2는 답의 큰 단락</h3>
 <p>H2는 H1에 대한 주요 답변 항목입니다. 검색 결과 상위 콘텐츠를 분석하면, 대부분 H2만 읽어도 전체 흐름이 이해되도록 구성되어 있습니다.</p>

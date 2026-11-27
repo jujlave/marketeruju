@@ -4,6 +4,7 @@ description: "구글에 글이 검색되지 않을 때 Search Console URL 검사
 slug: "search-console-indexing-troubleshooting-guide"
 url: "/blog/search-console-indexing-troubleshooting-guide/"
 date: "2026-11-17"
+lastmod: "2026-11-27"
 draft: false
 type: "blog"
 categories: ["seo-note"]
@@ -85,3 +86,5 @@ cover:
 <p>구글에 글이 보이지 않는 이유는 하나로 정해져 있지 않습니다. 미수집, 미색인, 의도된 중복 제외, 특정 검색어에서의 노출 부족을 구분해야 필요한 작업을 선택할 수 있습니다. 상태를 확인하지 않고 제목과 본문을 반복 수정하면 원인을 추적하기도 어려워집니다.</p>
 
 <p><a href="/blog/seo-basic-checklist/">SEO 기본 체크리스트</a>와 함께 중요한 페이지의 접근 상태부터 점검해보세요. 색인 문제가 해결된 뒤 검색 의도와 콘텐츠 구성을 검토하면 기술 문제와 콘텐츠 개선 과제를 더 명확하게 나눌 수 있습니다.</p>
+
+<p>페이지는 정상적으로 색인되어 있지만 이전보다 검색 클릭이 줄었다면 <a href="/blog/search-console-traffic-drop-analysis-guide/">Search Console 트래픽 하락 분석 가이드</a>를 이어서 확인할 수 있습니다. 클릭·노출·순위를 비교하고 감소가 집중된 페이지와 검색어부터 원인을 좁히는 과정입니다.</p>

@@ -7,6 +7,7 @@ aliases:
   - "/blog/seo-note/canonical-tag-seo-guide/"
   - "/blog/seo-notes/canonical-tag-seo-guide/"
 date: "2026-07-16"
+lastmod: "2026-11-27"
 draft: false
 type: "blog"
 categories: ["seo-note"]
@@ -223,6 +224,8 @@ sitemap.xml에는 A URL을 넣고, 페이지 canonical은 B URL로 지정하면 
 SEO 운영에서 중요한 것은 “canonical 태그가 들어갔는가”보다 “검색엔진이 이해할 수 있는 대표 URL 체계가 만들어졌는가”입니다.
 콘텐츠가 많아질수록 이 기준을 먼저 정리해 두는 것이 장기적인 검색 노출 관리에 도움이 됩니다.
 </p>
+
+<p>여러 언어로 콘텐츠를 운영한다면 대표 URL 지정과 번역본 연결을 구분해야 합니다. <a href="/blog/multilingual-seo-hreflang-url-guide/">다국어 SEO의 hreflang과 canonical 설계</a>에서 언어별 URL 예시와 상호 참조 점검 방법을 확인할 수 있습니다.</p>
 
 <h2>자주 묻는 질문</h2>
 

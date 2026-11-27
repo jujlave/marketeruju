@@ -9,6 +9,7 @@ aliases:
   - /blog/aeo-geo-note/ai-search-citations-language-region-aeo-geo-strategy/
   - /blog/seo-notes/ai-search-citations-language-region-aeo-geo-strategy/
 date: 2026-07-07
+lastmod: "2026-11-27"
 draft: false
 type: blog
 categories:
@@ -294,6 +295,8 @@ cover:
 
   <h3>다른 지역의 페이지가 인용되는 경우</h3>
   <p>한국 시장 질문에 글로벌 페이지나 다른 국가 페이지가 인용된다면, 언어-지역 신호가 충분히 정리되지 않았을 수 있습니다. 다국어 사이트에서는 URL 구조, hreflang, 페이지 언어, 지역 정보, 내부 링크 구조를 함께 점검해야 합니다.</p>
+
+  <p>언어별 페이지 관계를 정리하는 구체적인 방법은 <a href="/blog/multilingual-seo-hreflang-url-guide/">다국어 URL과 hreflang 설계 가이드</a>에서 확인할 수 있습니다. 이는 Google 검색을 위한 기본 점검이며, hreflang만으로 AI 서비스의 인용 대상을 통제할 수 있다는 의미는 아닙니다.</p>
 
   <h3>브랜드명이 분리되어 인식되는 경우</h3>
   <p>브랜드명, 도메인명, 제품명이 서로 다른 자산처럼 분리되어 인식될 수 있습니다. 예를 들어 공식 도메인과 브랜드명이 별도 엔티티처럼 보인다면, 외부 콘텐츠와 공식 사이트에서 브랜드 표기를 일관되게 관리할 필요가 있습니다.</p>

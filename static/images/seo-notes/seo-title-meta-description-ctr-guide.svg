@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="SEO 제목과 메타디스크립션: 검색 결과에서 전달할 정보">
+  <rect width="1600" height="900" fill="#f8f8f5"/>
+  <path d="M180 160h1240" fill="none" stroke="#7678ee" stroke-width="5"/>
+  <g fill="none" stroke="#343595" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="300" y="260" width="1000" height="330" rx="24"/>
+    <circle cx="355" cy="305" r="10"/>
+    <path d="M390 305h190M355 455h780m-780 60h580"/>
+    <path d="M355 385h650" stroke="#7678ee" stroke-width="12"/>
+    <path d="m1170 480 85 45-45 15-15 45-25-105Z" fill="#f8f8f5"/>
+  </g>
+  <text x="180" y="750" fill="#343595" font-family="Menlo, Consolas, monospace" font-size="34" letter-spacing="10">TITLE &amp; DESCRIPTION</text>
+  <text x="180" y="815" fill="#07070a" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800">Make the Answer Clear</text>
+</svg>

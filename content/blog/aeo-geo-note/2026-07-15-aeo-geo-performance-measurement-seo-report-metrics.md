@@ -7,6 +7,7 @@ aliases:
   - "/blog/aeo-geo-note/aeo-geo-performance-measurement-seo-report-metrics/"
   - "/blog/seo-notes/aeo-geo-performance-measurement-seo-report-metrics/"
 date: "2026-07-13T09:00:00+09:00"
+lastmod: "2026-11-27"
 draft: false
 type: "blog"
 categories: ["aeo-geo-note"]
@@ -316,7 +317,7 @@ cover:
   </tbody>
 </table>
 
-<p>기존 리포트 템플릿을 운영하고 있다면, AEO/GEO 항목은 별도의 큰 리포트로 만들기보다 월간 SEO 리포트의 보조 섹션으로 시작하는 것이 좋습니다. 기본 SEO 성과와 함께 봐야 실제 개선 액션을 정하기 쉽기 때문입니다. 기본 리포트 구조는 <a href="/blog/seo-report-template/">SEO Report Template</a> 글과 함께 연결해 활용할 수 있습니다.</p>
+<p>기존 리포트 템플릿을 운영하고 있다면, AEO/GEO 항목은 별도의 큰 리포트로 만들기보다 월간 SEO 리포트의 보조 섹션으로 시작하는 것이 좋습니다. 기본 SEO 성과와 함께 봐야 실제 개선 액션을 정하기 쉽기 때문입니다. 클릭 감소의 원인을 조사할 때는 <a href="/blog/search-console-traffic-drop-analysis-guide/">Search Console 트래픽 하락 분석 가이드</a>를 참고해 현상, 근거, 가설, 다음 조치를 정리할 수 있습니다.</p>
 
 <h2>AEO/GEO 성과 해석 시 주의할 점</h2>
 
