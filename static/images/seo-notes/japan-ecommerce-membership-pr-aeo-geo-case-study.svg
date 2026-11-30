@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="일본 이커머스 멤버십 PR의 AEO/GEO 테스트: 정확성, 인용, 지속성">
+  <rect width="1600" height="900" fill="#f8f8f5"/>
+  <path d="M180 160h1240" fill="none" stroke="#7678ee" stroke-width="5"/>
+  <g fill="none" stroke="#343595" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="240" y="270" width="330" height="280" rx="24"/>
+    <path d="M285 325h190m-190 55h240m-240 55h160"/>
+    <circle cx="495" cy="485" r="24" stroke="#7678ee"/>
+    <path d="m512 502 20 20M605 410h110m-25-25 25 25-25 25"/>
+    <rect x="750" y="300" width="220" height="220" rx="24"/>
+    <path d="M790 350h140m-140 45h100m-100 45h65M1005 410h110m-25-25 25 25-25 25"/>
+    <circle cx="1240" cy="410" r="90"/>
+    <path d="m1200 410 28 28 52-56" stroke="#7678ee" stroke-width="10"/>
+  </g>
+  <text x="180" y="750" fill="#343595" font-family="Menlo, Consolas, monospace" font-size="34" letter-spacing="10">PR &amp; AI ANSWERS</text>
+  <text x="180" y="815" fill="#07070a" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800">Track Accuracy and Citations</text>
+</svg>
