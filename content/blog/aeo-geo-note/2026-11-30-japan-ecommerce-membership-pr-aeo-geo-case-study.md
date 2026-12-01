@@ -5,6 +5,7 @@ summary: "일본 멤버십 PR 발행 후 행사 기간 정답률은 0%에서 67.
 slug: "japan-ecommerce-membership-pr-aeo-geo-case-study"
 url: "/blog/japan-ecommerce-membership-pr-aeo-geo-case-study/"
 date: "2026-11-30"
+lastmod: "2026-12-01"
 draft: false
 type: "blog"
 categories: ["aeo-geo-note"]
@@ -48,6 +49,12 @@ cover:
 <p>아래 수치는 관찰 종료일을 연장하고 주간 비교로 정리한 후속 리포트 기준입니다. 발행 당일을 제외한 발행 전 7일, 발행 후 첫 주 7일, 둘째 주 7일을 비교했고, 이후 3일은 보조 관찰로 구분했습니다. PR 인용 누계는 발행 후 첫 수집일부터 17일간입니다. ‘인용’은 답변의 근거로 추적 대상 PR·관련 기사 URL을 제시한 경우이며, 단순 검색이나 기사 발견과 구분했습니다.</p>
 
 <h2>PR 발행 후 어떤 결과가 있었을까?</h2>
+
+{{< note-chart id="pr-accuracy" >}}
+
+{{< note-chart id="pr-visibility" >}}
+
+{{< note-chart id="pr-citation-rates" >}}
 
 <table>
   <thead><tr><th>관찰 항목</th><th>결과</th><th>해석</th></tr></thead>

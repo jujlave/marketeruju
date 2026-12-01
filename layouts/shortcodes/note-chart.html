@@ -1,0 +1,36 @@
+{{- $id := .Get "id" -}}
+{{- $chart := index site.Data.note_charts $id -}}
+{{- if not $chart -}}
+  {{- errorf "Unknown note chart %q in %s" $id .Position -}}
+{{- else -}}
+<figure class="note-chart" aria-labelledby="chart-{{ $id }}-title" aria-describedby="chart-{{ $id }}-note">
+  <figcaption id="chart-{{ $id }}-title">{{ $chart.title }}</figcaption>
+  <div class="note-chart-unit">단위: {{ $chart.unit }} · 막대 기준선: 0</div>
+  <div class="note-chart-groups">
+    {{- range $group := $chart.groups }}
+    <div class="note-chart-group">
+      <div class="note-chart-label">{{ $group.label }}</div>
+      {{- range $i, $value := $group.values }}
+      {{- if or (lt $value 0) (gt $value $chart.max) }}{{ errorf "Invalid value in note chart %s" $id }}{{ end -}}
+      <div class="note-chart-row">
+        <span class="note-chart-series">{{ index $chart.series $i }}</span>
+        <span class="note-chart-track" aria-hidden="true"><span class="note-chart-fill series-{{ $i }}" style="{{ printf "width: %.4f%%" (mul (div (float $value) (float $chart.max)) 100) | safeCSS }}"></span></span>
+        <strong class="note-chart-value">{{ $value }}{{ $chart.unit }}</strong>
+      </div>
+      {{- end }}
+    </div>
+    {{- end }}
+  </div>
+  <div class="note-chart-axis" aria-hidden="true"><span></span><div>{{ range $chart.ticks }}<span>{{ . }}</span>{{ end }}</div><span>{{ $chart.unit }}</span></div>
+  <p class="note-chart-note" id="chart-{{ $id }}-note">{{ $chart.note }}</p>
+  <p class="note-chart-source">{{ $chart.source }}</p>
+  <details class="note-chart-data">
+    <summary>그래프 데이터 표로 보기</summary>
+    <table class="note-chart-table">
+      <caption>{{ $chart.title }} (단위: {{ $chart.unit }})</caption>
+      <thead><tr><th scope="col">구분</th>{{ range $chart.series }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
+      <tbody>{{ range $chart.groups }}<tr><th scope="row">{{ .label }}</th>{{ range .values }}<td class="is-numeric">{{ . }}{{ $chart.unit }}</td>{{ end }}</tr>{{ end }}</tbody>
+    </table>
+  </details>
+</figure>
+{{- end -}}

@@ -5,6 +5,7 @@ summary: "프로파운드로 한국·일본 AI 답변의 브랜드 언급과 인
 slug: "profound-ai-visibility-monitoring-review"
 url: "/blog/profound-ai-visibility-monitoring-review/"
 date: "2026-11-30"
+lastmod: "2026-12-01"
 draft: false
 type: "blog"
 categories: ["aeo-geo-note"]
@@ -63,6 +64,8 @@ cover:
 
 <h3>전체 가시성과 ChatGPT의 변화 방향이 달랐다</h3>
 
+{{< note-chart id="profound-visibility" >}}
+
 <table>
   <thead><tr><th>한국 10월 지표</th><th>확인 값</th><th>직전 비교 기간 대비 변화</th></tr></thead>
   <tbody>
@@ -79,6 +82,8 @@ cover:
 <p>이 데이터에서 정할 수 있는 다음 점검은 트레이닝화 관련 질문의 실제 답변과 인용 URL을 확인하고, 제품 용도·비교 기준을 설명하는 페이지를 검토하는 것입니다. 수치만으로 특정 카피나 페이지가 하락의 원인이라고 결론 내릴 수는 없습니다.</p>
 
 <h3>브랜드 가시성과 공식 사이트 인용도 다르게 움직였다</h3>
+
+{{< note-chart id="profound-citations" >}}
 
 <table>
   <thead><tr><th>한국 공식 도메인 관련 항목</th><th>직전 비교 기간</th><th>2026년 10월</th></tr></thead>
@@ -106,16 +111,7 @@ cover:
 
 <p>한국 10월 리포트에서 공식 사이트의 상위 인용 URL 100개를 분류한 결과, <strong>PLP 77개와 PDP 18개로 두 유형이 합계 95%</strong>를 차지했습니다. 이 값은 상위 URL 100개의 구성 비율이며, 전체 인용 횟수의 95%나 사이트 전체 페이지의 95%를 뜻하지 않습니다.</p>
 
-<table>
-  <thead><tr><th>한국 공식 사이트 상위 인용 URL 유형</th><th>URL 수</th><th>상위 100개 중 비중</th></tr></thead>
-  <tbody>
-    <tr><td>PLP: 상품 목록</td><td>77개</td><td>77%</td></tr>
-    <tr><td>PDP: 상품 상세</td><td>18개</td><td>18%</td></tr>
-    <tr><td>블로그</td><td>2개</td><td>2%</td></tr>
-    <tr><td>CLP: 카테고리 랜딩</td><td>2개</td><td>2%</td></tr>
-    <tr><td>홈페이지</td><td>1개</td><td>1%</td></tr>
-  </tbody>
-</table>
+{{< note-chart id="profound-page-types" >}}
 
 <p>상위 100개 URL에서 발생한 인용은 1,204회로, 한국 공식 도메인의 전체 1,893회 중 약 63.6%였습니다. <strong>‘PLP·PDP의 URL 구성 비중 95%’와 ‘상위 100개 URL의 인용 비중 63.6%’는 분모가 다른 지표</strong>입니다. 페이지 유형과 실제 인용 규모를 함께 봐야 콘텐츠 작업의 우선순위를 정할 수 있습니다.</p>
 

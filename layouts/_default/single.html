@@ -87,10 +87,14 @@
 
   {{- if .Content }}
   <div class="post-content md-content">
+    {{- $articleContent := .Content -}}
+    {{- if $isSeoNote -}}
+      {{- $articleContent = replaceRE `(?s)<table(?:\s[^>]*)?>.*?</table>` `<div class="article-table-scroll" role="region" aria-label="콘텐츠 데이터 표, 가로 스크롤 가능" tabindex="0">$0</div>` $articleContent -}}
+    {{- end -}}
     {{- if or (.Param "disableAnchoredHeadings") $isWorkLog }}
-    {{ .Content }}
+    {{ $articleContent | safeHTML }}
     {{- else }}
-    {{- partial "anchored_headings.html" .Content -}}
+    {{- partial "anchored_headings.html" $articleContent -}}
     {{- end }}
   </div>
   {{- end }}
