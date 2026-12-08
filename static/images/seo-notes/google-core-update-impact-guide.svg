@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="구글 코어 업데이트 대응: 일정 확인, 성과 비교, 콘텐츠 개선과 기록">
+  <rect width="1600" height="900" fill="#f8f8f5"/>
+  <path d="M180 160h1240" fill="none" stroke="#7678ee" stroke-width="5"/>
+  <g fill="none" stroke="#343595" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="220" y="275" width="300" height="255" rx="24"/>
+    <path d="M220 345h300m-225-95v50m150-50v50M275 395h55m50 0h55m-160 65h55m50 0h55"/>
+    <path d="M565 410h90m-25-25 25 25-25 25"/>
+    <rect x="700" y="275" width="270" height="255" rx="24"/>
+    <path d="M745 475V330m0 145h180m-150-45 45-50 50 30 45-65" stroke="#7678ee" stroke-width="7"/>
+    <path d="M1015 410h90m-25-25 25 25-25 25"/>
+    <rect x="1150" y="275" width="240" height="255" rx="24"/>
+    <path d="m1185 340 12 12 22-27m20 14h110m-164 63 12 12 22-27m20 14h110m-164 63 12 12 22-27m20 14h110"/>
+  </g>
+  <text x="180" y="750" fill="#343595" font-family="Menlo, Consolas, monospace" font-size="34" letter-spacing="10">2026 CORE UPDATES</text>
+  <text x="180" y="815" fill="#07070a" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800">Check, Compare, Improve</text>
+</svg>
