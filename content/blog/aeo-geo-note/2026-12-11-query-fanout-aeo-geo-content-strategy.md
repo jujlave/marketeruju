@@ -26,12 +26,13 @@ cover:
 
 <p>모니터링에서는 보통 추적할 질문을 정하고, 같은 조건으로 반복 수집한 답변에서 브랜드 언급과 인용 출처를 확인합니다. 여기에 서비스나 도구가 제공하는 검색 쿼리 데이터를 더하면 답변이 만들어지는 과정의 일부도 살펴볼 수 있습니다.</p>
 
-<table>
-  <thead><tr><th>구분</th><th>확인하는 데이터</th><th>알아보려는 내용</th></tr></thead>
+<table class="article-table table-stack">
+  <caption>AEO·GEO 모니터링에서는 무엇을 추적할까?</caption>
+  <thead><tr><th scope="col">구분</th><th scope="col">확인하는 데이터</th><th scope="col">알아보려는 내용</th></tr></thead>
   <tbody>
-    <tr><td>사용자의 질문</td><td>입력한 프롬프트와 대화 조건</td><td>어떤 질문에 대한 결과인가?</td></tr>
-    <tr><td>검색 과정</td><td>공개된 검색 쿼리와 조회 출처</td><td>답변을 위해 어떤 정보를 찾았는가?</td></tr>
-    <tr><td>최종 답변</td><td>브랜드 언급, 설명 내용, 인용 링크</td><td>무엇을 답했고 어떤 출처를 제시했는가?</td></tr>
+    <tr><th scope="row" data-label="구분">사용자의 질문</th><td data-label="확인하는 데이터">입력한 프롬프트와 대화 조건</td><td data-label="알아보려는 내용">어떤 질문에 대한 결과인가?</td></tr>
+    <tr><th scope="row" data-label="구분">검색 과정</th><td data-label="확인하는 데이터">공개된 검색 쿼리와 조회 출처</td><td data-label="알아보려는 내용">답변을 위해 어떤 정보를 찾았는가?</td></tr>
+    <tr><th scope="row" data-label="구분">최종 답변</th><td data-label="확인하는 데이터">브랜드 언급, 설명 내용, 인용 링크</td><td data-label="알아보려는 내용">무엇을 답했고 어떤 출처를 제시했는가?</td></tr>
   </tbody>
 </table>
 
@@ -45,13 +46,14 @@ cover:
 
 <p>예를 들어 사용자가 “러닝을 처음 시작하는 사람이 신을 운동화를 고를 때 무엇을 봐야 하나요?”라고 질문했다고 가정해보겠습니다. AI는 답변에 필요한 정보를 다음처럼 나누어 검색할 수 있습니다.</p>
 
-<table>
-  <thead><tr><th>확인할 하위 주제</th><th>확장 검색 쿼리 예시</th><th>콘텐츠에서 설명할 정보</th></tr></thead>
+<table class="article-table table-stack">
+  <caption>쿼리 팬아웃은 질문을 여러 검색어로 확장하는 과정이다</caption>
+  <thead><tr><th scope="col">확인할 하위 주제</th><th scope="col">확장 검색 쿼리 예시</th><th scope="col">콘텐츠에서 설명할 정보</th></tr></thead>
   <tbody>
-    <tr><td>기본 선택 기준</td><td>초보 러닝화 선택 기준</td><td>사이즈, 착화감, 사용 목적</td></tr>
-    <tr><td>주요 기능</td><td>러닝화 쿠셔닝 안정성 차이</td><td>기능의 역할과 선택 조건</td></tr>
-    <tr><td>사용 환경</td><td>로드 러닝화 트레일 러닝화 차이</td><td>노면에 따른 용도 차이</td></tr>
-    <tr><td>구매 조건</td><td>러닝화 사이즈 교환 반품 조건</td><td>구매 전 확인할 공식 정책</td></tr>
+    <tr><th scope="row" data-label="확인할 하위 주제">기본 선택 기준</th><td data-label="확장 검색 쿼리 예시">초보 러닝화 선택 기준</td><td data-label="콘텐츠에서 설명할 정보">사이즈, 착화감, 사용 목적</td></tr>
+    <tr><th scope="row" data-label="확인할 하위 주제">주요 기능</th><td data-label="확장 검색 쿼리 예시">러닝화 쿠셔닝 안정성 차이</td><td data-label="콘텐츠에서 설명할 정보">기능의 역할과 선택 조건</td></tr>
+    <tr><th scope="row" data-label="확인할 하위 주제">사용 환경</th><td data-label="확장 검색 쿼리 예시">로드 러닝화 트레일 러닝화 차이</td><td data-label="콘텐츠에서 설명할 정보">노면에 따른 용도 차이</td></tr>
+    <tr><th scope="row" data-label="확인할 하위 주제">구매 조건</th><td data-label="확장 검색 쿼리 예시">러닝화 사이즈 교환 반품 조건</td><td data-label="콘텐츠에서 설명할 정보">구매 전 확인할 공식 정책</td></tr>
   </tbody>
 </table>
 
@@ -105,15 +107,16 @@ cover:
 
 <p>보고서에서는 질문부터 최종 답변까지 연결해 기록하는 것이 좋습니다. 검색 쿼리를 확인할 수 없다면 “미제공”으로 남기고, 추정한 검색어를 실제 기록과 섞지 않습니다.</p>
 
-<table>
-  <thead><tr><th>기록 항목</th><th>남길 내용</th></tr></thead>
+<table class="article-table table-stack table-definition">
+  <caption>수집한 데이터는 어떻게 정리하면 좋을까?</caption>
+  <thead><tr><th scope="col">기록 항목</th><th scope="col">남길 내용</th></tr></thead>
   <tbody>
-    <tr><td>수집 조건</td><td>수집일, 서비스·모델, 언어·지역, 검색 사용 여부, 반복 수집 횟수</td></tr>
-    <tr><td>원래 질문</td><td>입력한 프롬프트와 결과에 영향을 줄 수 있는 이전 대화</td></tr>
-    <tr><td>검색 쿼리</td><td>공개된 실제 검색어, 수집 경로, 제공되지 않은 항목</td></tr>
-    <tr><td>조회·인용 출처</td><td>조회 URL과 최종 인용 URL을 구분한 목록</td></tr>
-    <tr><td>관찰 결과</td><td>반복되는 하위 주제, 브랜드 언급과 설명의 정확성</td></tr>
-    <tr><td>개선 작업</td><td>대상 페이지, 보완할 정보, 수정 이유와 적용일</td></tr>
+    <tr><th scope="row" data-label="기록 항목">수집 조건</th><td data-label="남길 내용">수집일, 서비스·모델, 언어·지역, 검색 사용 여부, 반복 수집 횟수</td></tr>
+    <tr><th scope="row" data-label="기록 항목">원래 질문</th><td data-label="남길 내용">입력한 프롬프트와 결과에 영향을 줄 수 있는 이전 대화</td></tr>
+    <tr><th scope="row" data-label="기록 항목">검색 쿼리</th><td data-label="남길 내용">공개된 실제 검색어, 수집 경로, 제공되지 않은 항목</td></tr>
+    <tr><th scope="row" data-label="기록 항목">조회·인용 출처</th><td data-label="남길 내용">조회 URL과 최종 인용 URL을 구분한 목록</td></tr>
+    <tr><th scope="row" data-label="기록 항목">관찰 결과</th><td data-label="남길 내용">반복되는 하위 주제, 브랜드 언급과 설명의 정확성</td></tr>
+    <tr><th scope="row" data-label="기록 항목">개선 작업</th><td data-label="남길 내용">대상 페이지, 보완할 정보, 수정 이유와 적용일</td></tr>
   </tbody>
 </table>
 

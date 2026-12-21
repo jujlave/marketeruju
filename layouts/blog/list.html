@@ -27,9 +27,9 @@
 
 <div class="post-content">
   <ul class="terms-tags">
-    <li><a href="/blog/work-log/">Work Log</a></li>
-    <li><a href="/blog/seo-note/">SEO Note</a></li>
-    <li><a href="/blog/aeo-geo-note/">AEO-GEO Note</a></li>
+    <li><a href="/blog/work-log/"{{ if eq .RelPermalink "/blog/work-log/" }} aria-current="page"{{ end }}>Work Log</a></li>
+    <li><a href="/blog/seo-note/"{{ if eq .RelPermalink "/blog/seo-note/" }} aria-current="page"{{ end }}>SEO Note</a></li>
+    <li><a href="/blog/aeo-geo-note/"{{ if eq .RelPermalink "/blog/aeo-geo-note/" }} aria-current="page"{{ end }}>AEO-GEO Note</a></li>
   </ul>
 </div>
 
@@ -84,7 +84,7 @@
   </header>
   {{- if (ne (.Param "hideSummary") true) }}
   <div class="entry-content">
-    <p>{{ .Summary | plainify | htmlUnescape }}{{ if .Truncated }}...{{ end }}</p>
+    <p>{{ (.Description | default .Summary) | plainify | htmlUnescape | truncate 150 }}</p>
   </div>
   {{- end }}
   {{- if not (.Param "hideMeta") }}

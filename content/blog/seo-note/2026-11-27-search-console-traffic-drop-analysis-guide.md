@@ -43,13 +43,14 @@ cover:
 
 <p>클릭수만으로 원인을 정할 수는 없습니다. CTR은 클릭수를 노출수로 나눈 값이고, 평균 게재순위는 보고서 범위의 노출을 집계한 평균입니다. 상세 정의는 <a href="https://support.google.com/webmasters/answer/7576553?hl=ko" target="_blank" rel="noopener">Search Console 실적 보고서 도움말</a>을 참고할 수 있습니다.</p>
 
-<table>
-  <thead><tr><th>관찰한 변화</th><th>우선 확인할 가설</th><th>다음 확인</th></tr></thead>
+<table class="article-table table-stack table-action">
+  <caption>클릭·노출·CTR·순위를 함께 읽는다</caption>
+  <thead><tr><th scope="col">관찰한 변화</th><th scope="col">우선 확인할 가설</th><th scope="col">다음 확인</th></tr></thead>
   <tbody>
-    <tr><td>노출과 클릭이 함께 감소</td><td>검색 수요 감소, 순위 하락, 색인·접근 문제</td><td>감소한 쿼리의 수요와 대상 URL 상태를 비교한다.</td></tr>
-    <tr><td>노출은 비슷하지만 클릭·CTR 감소</td><td>검색 결과 구성, 제목·설명문, 노출 쿼리 구성 변화</td><td>동일 쿼리·기기·국가에서 순위와 검색 결과를 확인한다.</td></tr>
-    <tr><td>평균 순위는 좋아졌지만 클릭 감소</td><td>노출되던 쿼리 일부가 사라져 평균의 구성이 달라짐</td><td>사이트 평균 대신 감소한 페이지와 쿼리를 확인한다.</td></tr>
-    <tr><td>특정 날짜부터 여러 페이지가 급감</td><td>사이트 배포, 서버 문제, 검색 환경 변화</td><td>변경 이력과 접근·색인 상태를 대조한다.</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">노출과 클릭이 함께 감소</th><td data-label="우선 확인할 가설">검색 수요 감소, 순위 하락, 색인·접근 문제</td><td data-label="다음 확인">감소한 쿼리의 수요와 대상 URL 상태를 비교한다.</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">노출은 비슷하지만 클릭·CTR 감소</th><td data-label="우선 확인할 가설">검색 결과 구성, 제목·설명문, 노출 쿼리 구성 변화</td><td data-label="다음 확인">동일 쿼리·기기·국가에서 순위와 검색 결과를 확인한다.</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">평균 순위는 좋아졌지만 클릭 감소</th><td data-label="우선 확인할 가설">노출되던 쿼리 일부가 사라져 평균의 구성이 달라짐</td><td data-label="다음 확인">사이트 평균 대신 감소한 페이지와 쿼리를 확인한다.</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">특정 날짜부터 여러 페이지가 급감</th><td data-label="우선 확인할 가설">사이트 배포, 서버 문제, 검색 환경 변화</td><td data-label="다음 확인">변경 이력과 접근·색인 상태를 대조한다.</td></tr>
   </tbody>
 </table>
 

@@ -3,33 +3,63 @@
 {{- if not $chart -}}
   {{- errorf "Unknown note chart %q in %s" $id .Position -}}
 {{- else -}}
-<figure class="note-chart" aria-labelledby="chart-{{ $id }}-title" aria-describedby="chart-{{ $id }}-note">
+{{- range $group := $chart.groups -}}
+  {{- range $value := $group.values -}}
+    {{- if or (lt $value 0) (gt $value $chart.max) -}}
+      {{- errorf "Invalid value in note chart %s" $id -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<figure class="note-chart{{ if eq $chart.type "composition" }} note-chart--composition{{ end }}" aria-labelledby="chart-{{ $id }}-title" aria-describedby="chart-{{ $id }}-note">
   <figcaption id="chart-{{ $id }}-title">{{ $chart.title }}</figcaption>
-  <div class="note-chart-unit">단위: {{ $chart.unit }} · 막대 기준선: 0</div>
-  <div class="note-chart-groups">
-    {{- range $group := $chart.groups }}
-    <div class="note-chart-group">
-      <div class="note-chart-label">{{ $group.label }}</div>
-      {{- range $i, $value := $group.values }}
-      {{- if or (lt $value 0) (gt $value $chart.max) }}{{ errorf "Invalid value in note chart %s" $id }}{{ end -}}
-      <div class="note-chart-row">
-        <span class="note-chart-series">{{ index $chart.series $i }}</span>
-        <span class="note-chart-track" aria-hidden="true"><span class="note-chart-fill series-{{ $i }}" style="{{ printf "width: %.4f%%" (mul (div (float $value) (float $chart.max)) 100) | safeCSS }}"></span></span>
-        <strong class="note-chart-value">{{ $value }}{{ $chart.unit }}</strong>
+  {{- if ne $chart.type "composition" }}
+  <div class="note-chart-unit">단위: {{ $chart.unit }} · 축 범위: 0~{{ partial "metric_value.html" $chart.max }}{{ $chart.unit }} · 기준선 0</div>
+  {{- end }}
+  {{- with $chart.event }}<p class="note-chart-event">{{ . }}</p>{{ end -}}
+  {{- with $chart.callout }}<p class="note-chart-callout">{{ . }}</p>{{ end -}}
+  {{- with $chart.context }}<p class="note-chart-context">{{ . }}</p>{{ end -}}
+  {{- if eq $chart.type "composition" -}}
+    {{- $total := 0 -}}
+    {{- range $chart.groups }}{{ $total = add $total (index .values 0) }}{{ end -}}
+    {{- if ne (float $total) (float $chart.max) }}{{ errorf "Composition total must equal maximum in %s" $id }}{{ end -}}
+    <div class="note-chart-composition" aria-hidden="true">
+      {{- range $i, $group := $chart.groups }}
+      <span class="composition-segment composition-color-{{ $i }}" style="{{ printf "width: %.4f%%" (mul (div (float (index $group.values 0)) (float $chart.max)) 100) | safeCSS }}"></span>
+      {{- end }}
+    </div>
+    <ul class="note-chart-composition-key">
+      {{- range $i, $group := $chart.groups }}
+      <li><span class="composition-swatch composition-color-{{ $i }}" aria-hidden="true"></span><span>{{ $group.label }}</span><strong>{{ partial "metric_value.html" (index $group.values 0) }}{{ $chart.unit }}</strong></li>
+      {{- end }}
+    </ul>
+  {{- else }}
+    <div class="note-chart-groups">
+      {{- range $group := $chart.groups }}
+      <div class="note-chart-group">
+        <div class="note-chart-group-head"><span class="note-chart-label">{{ $group.label }}</span>{{ with $group.change }}<span class="note-chart-change">{{ . }}</span>{{ end }}</div>
+        {{- with $group.sample }}<div class="note-chart-sample">{{ . }}</div>{{ end -}}
+        {{- range $i, $value := $group.values }}
+        <div class="note-chart-row">
+          <span class="note-chart-series"><span class="note-chart-swatch{{ if and (gt (len $chart.series) 1) (eq $i 0) }} is-previous{{ end }}" aria-hidden="true"></span>{{ index $chart.series $i }}</span>
+          <strong class="note-chart-value">{{ partial "metric_value.html" $value }}{{ $chart.unit }}</strong>
+          <span class="note-chart-track{{ if eq $value 0 }} is-zero{{ end }}" aria-hidden="true"><span class="note-chart-fill series-{{ $i }}" style="{{ printf "width: %.4f%%" (mul (div (float $value) (float $chart.max)) 100) | safeCSS }}"></span></span>
+        </div>
+        {{- end }}
       </div>
       {{- end }}
     </div>
-    {{- end }}
-  </div>
-  <div class="note-chart-axis" aria-hidden="true"><span></span><div>{{ range $chart.ticks }}<span>{{ . }}</span>{{ end }}</div><span>{{ $chart.unit }}</span></div>
+    <div class="note-chart-axis" aria-hidden="true">
+      {{- range $i, $tick := $chart.ticks }}<span style="{{ printf "left: %.4f%%" (mul (div (float $i) (float (sub (len $chart.ticks) 1))) 100) | safeCSS }}">{{ partial "metric_value.html" $tick }}</span>{{ end -}}
+    </div>
+  {{- end }}
   <p class="note-chart-note" id="chart-{{ $id }}-note">{{ $chart.note }}</p>
   <p class="note-chart-source">{{ $chart.source }}</p>
   <details class="note-chart-data">
     <summary>그래프 데이터 표로 보기</summary>
-    <table class="note-chart-table">
+    <table class="article-table table-stack table-metrics note-chart-table">
       <caption>{{ $chart.title }} (단위: {{ $chart.unit }})</caption>
       <thead><tr><th scope="col">구분</th>{{ range $chart.series }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
-      <tbody>{{ range $chart.groups }}<tr><th scope="row">{{ .label }}</th>{{ range .values }}<td class="is-numeric">{{ . }}{{ $chart.unit }}</td>{{ end }}</tr>{{ end }}</tbody>
+      <tbody>{{ range $chart.groups }}<tr><th scope="row" data-label="구분">{{ .label }}</th>{{ range $i, $value := .values }}<td class="is-numeric" data-label="{{ index $chart.series $i }}">{{ partial "metric_value.html" $value }}{{ $chart.unit }}</td>{{ end }}</tr>{{ end }}</tbody>
     </table>
   </details>
 </figure>

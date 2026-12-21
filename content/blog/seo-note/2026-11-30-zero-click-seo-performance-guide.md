@@ -32,12 +32,13 @@ cover:
 
 <p>먼저 Search Console에서 클릭 감소량이 큰 페이지를 찾고, 해당 페이지의 검색어별 노출수·CTR·평균 순위를 함께 비교합니다. 국가와 기기, 브랜드 검색 여부도 구분합니다. 비교 기간은 일수와 요일 구성을 맞추고 계절성이나 캠페인 변화도 확인합니다.</p>
 
-<table>
-  <thead><tr><th>관찰한 변화</th><th>확인할 내용</th><th>다음 조치</th></tr></thead>
+<table class="article-table table-stack table-action">
+  <caption>클릭 감소의 원인부터 구분한다</caption>
+  <thead><tr><th scope="col">관찰한 변화</th><th scope="col">확인할 내용</th><th scope="col">다음 조치</th></tr></thead>
   <tbody>
-    <tr><td>노출과 클릭이 함께 감소</td><td>검색 수요, 순위, 색인·접근 상태</td><td>감소한 검색어와 URL의 상태를 먼저 확인한다.</td></tr>
-    <tr><td>같은 검색어·국가·기기에서 순위와 노출은 비슷하지만 CTR 감소</td><td>검색 결과 구성과 제목·설명문 변화</td><td>AI 요약과 다른 검색 기능, 경쟁 결과를 관찰한다.</td></tr>
-    <tr><td>클릭은 유지되지만 전환 감소</td><td>유입 의도, 상품·서비스 조건, 전환 동선과 측정 상태</td><td>랜딩 페이지와 핵심 행동의 이탈 지점을 확인한다.</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">노출과 클릭이 함께 감소</th><td data-label="확인할 내용">검색 수요, 순위, 색인·접근 상태</td><td data-label="다음 조치">감소한 검색어와 URL의 상태를 먼저 확인한다.</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">같은 검색어·국가·기기에서 순위와 노출은 비슷하지만 CTR 감소</th><td data-label="확인할 내용">검색 결과 구성과 제목·설명문 변화</td><td data-label="다음 조치">AI 요약과 다른 검색 기능, 경쟁 결과를 관찰한다.</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">클릭은 유지되지만 전환 감소</th><td data-label="확인할 내용">유입 의도, 상품·서비스 조건, 전환 동선과 측정 상태</td><td data-label="다음 조치">랜딩 페이지와 핵심 행동의 이탈 지점을 확인한다.</td></tr>
   </tbody>
 </table>
 
@@ -68,12 +69,13 @@ cover:
 
 <p>아래는 정보 제공을 확장하는 기획 예시이며 실제 성과 실험 결과는 아닙니다.</p>
 
-<table>
-  <thead><tr><th>기본 정보</th><th>방문해서 확인할 추가 가치</th></tr></thead>
+<table class="article-table table-stack table-definition">
+  <caption>답은 먼저 제공하고 근거와 적용 방법을 강화한다</caption>
+  <thead><tr><th scope="col">기본 정보</th><th scope="col">방문해서 확인할 추가 가치</th></tr></thead>
   <tbody>
-    <tr><td>러닝화 선택 기준</td><td>주행 환경과 발볼에 따른 비교표, 직접 착화한 조건과 관찰 결과</td></tr>
-    <tr><td>SEO 비용 설명</td><td>작업 범위별 견적 기준, 포함·제외 항목, 조건을 입력하는 계산 도구</td></tr>
-    <tr><td>색인 문제의 정의</td><td>상태별 진단 순서, 실제 확인 화면, 조치 후 기록 양식</td></tr>
+    <tr><th scope="row" data-label="기본 정보">러닝화 선택 기준</th><td data-label="방문해서 확인할 추가 가치">주행 환경과 발볼에 따른 비교표, 직접 착화한 조건과 관찰 결과</td></tr>
+    <tr><th scope="row" data-label="기본 정보">SEO 비용 설명</th><td data-label="방문해서 확인할 추가 가치">작업 범위별 견적 기준, 포함·제외 항목, 조건을 입력하는 계산 도구</td></tr>
+    <tr><th scope="row" data-label="기본 정보">색인 문제의 정의</th><td data-label="방문해서 확인할 추가 가치">상태별 진단 순서, 실제 확인 화면, 조치 후 기록 양식</td></tr>
   </tbody>
 </table>
 
@@ -95,13 +97,14 @@ cover:
 
 <p>측정 범위를 넓히되 클릭과 전환의 변화를 계속 추적해야 합니다. 검색에서 브랜드와 콘텐츠가 발견되는 과정, 실제 방문, 사업 기여를 함께 보면 개선할 지점을 더 구체적으로 찾을 수 있습니다.</p>
 
-<table>
-  <thead><tr><th>측정 단계</th><th>살펴볼 지표</th><th>해석 기준</th></tr></thead>
+<table class="article-table table-stack table-action">
+  <caption>노출·방문·사업 성과를 함께 보고한다</caption>
+  <thead><tr><th scope="col">측정 단계</th><th scope="col">살펴볼 지표</th><th scope="col">해석 기준</th></tr></thead>
   <tbody>
-    <tr><td>검색에서 발견</td><td>주요 주제의 노출수, 고정한 질문 집합에서의 AI 답변 내 브랜드 언급과 출처 링크</td><td>브랜드 언급과 공식 URL 인용을 구분하고 관찰 범위를 기록한다.</td></tr>
-    <tr><td>사이트 방문</td><td>검색어 유형별 클릭·CTR, 주요 랜딩 페이지의 자연검색 유입</td><td>국가·기기·순위와 유입 의도를 함께 비교한다.</td></tr>
-    <tr><td>사업 성과</td><td>전환 수·전환율, 매출, 유효 문의</td><td>전환율뿐 아니라 성과의 절대 규모와 문의 품질도 확인한다.</td></tr>
-    <tr><td>후속 탐색</td><td>브랜드 검색 추이, 재방문</td><td>다른 마케팅 활동의 영향을 포함한 보조 지표로 해석한다.</td></tr>
+    <tr><th scope="row" data-label="측정 단계">검색에서 발견</th><td data-label="살펴볼 지표">주요 주제의 노출수, 고정한 질문 집합에서의 AI 답변 내 브랜드 언급과 출처 링크</td><td data-label="해석 기준">브랜드 언급과 공식 URL 인용을 구분하고 관찰 범위를 기록한다.</td></tr>
+    <tr><th scope="row" data-label="측정 단계">사이트 방문</th><td data-label="살펴볼 지표">검색어 유형별 클릭·CTR, 주요 랜딩 페이지의 자연검색 유입</td><td data-label="해석 기준">국가·기기·순위와 유입 의도를 함께 비교한다.</td></tr>
+    <tr><th scope="row" data-label="측정 단계">사업 성과</th><td data-label="살펴볼 지표">전환 수·전환율, 매출, 유효 문의</td><td data-label="해석 기준">전환율뿐 아니라 성과의 절대 규모와 문의 품질도 확인한다.</td></tr>
+    <tr><th scope="row" data-label="측정 단계">후속 탐색</th><td data-label="살펴볼 지표">브랜드 검색 추이, 재방문</td><td data-label="해석 기준">다른 마케팅 활동의 영향을 포함한 보조 지표로 해석한다.</td></tr>
   </tbody>
 </table>
 

@@ -3,6 +3,19 @@
 {{- $gtm := site.Params.gtmId | default "" -}}
 {{- $naver := site.Params.naverSiteVerification | default "" -}}
 
+{{- $siteStyle := resources.Get "css/site.css" | resources.Minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $siteStyle.RelPermalink }}" integrity="{{ $siteStyle.Data.Integrity }}" crossorigin="anonymous">
+
+{{- if eq .Section "blog" -}}
+{{- $dataStyle := resources.Get "css/article-data.css" | resources.Minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $dataStyle.RelPermalink }}" integrity="{{ $dataStyle.Data.Integrity }}" crossorigin="anonymous">
+{{- end -}}
+
+{{- if eq .Type "portfolio" -}}
+{{- $portfolioStyle := resources.Get "css/portfolio.css" | resources.Minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $portfolioStyle.RelPermalink }}" integrity="{{ $portfolioStyle.Data.Integrity }}" crossorigin="anonymous">
+{{- end -}}
+
 {{- if .IsHome -}}
 {{- $homeStyle := resources.Get "css/home.css" | resources.Minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $homeStyle.RelPermalink }}" integrity="{{ $homeStyle.Data.Integrity }}" crossorigin="anonymous">

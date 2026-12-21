@@ -1,0 +1,5 @@
+{{- $value := printf "%v" . -}}
+{{- if not (strings.Contains $value ".") -}}
+  {{- $value = replaceRE `(\d)(\d{3})$` `${1},${2}` $value -}}
+{{- end -}}
+{{- return $value -}}

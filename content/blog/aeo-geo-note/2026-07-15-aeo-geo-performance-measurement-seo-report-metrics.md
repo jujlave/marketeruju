@@ -38,44 +38,45 @@ cover:
 
 <p>따라서 리포트의 기본 구조는 기존 SEO 지표를 유지하되, AI 검색 환경에서 추가로 확인해야 할 항목을 보조 지표로 붙이는 방식이 적합합니다.</p>
 
-<table>
+<table class="article-table table-stack">
+  <caption>기존 SEO 리포트 지표는 계속 봐야 한다</caption>
   <thead>
     <tr>
-      <th>기존 SEO 지표</th>
-      <th>확인 의미</th>
-      <th>AEO/GEO와의 연결</th>
+      <th scope="col">기존 SEO 지표</th>
+      <th scope="col">확인 의미</th>
+      <th scope="col">AEO/GEO와의 연결</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>노출수</td>
-      <td>검색 결과에서 페이지가 얼마나 자주 발견되는지 확인합니다.</td>
-      <td>AI가 참고할 수 있는 검색 기반 콘텐츠 풀에 들어갈 가능성과 연결됩니다.</td>
+      <th scope="row" data-label="기존 SEO 지표">노출수</th>
+      <td data-label="확인 의미">검색 결과에서 페이지가 얼마나 자주 발견되는지 확인합니다.</td>
+      <td data-label="AEO/GEO와의 연결">AI가 참고할 수 있는 검색 기반 콘텐츠 풀에 들어갈 가능성과 연결됩니다.</td>
     </tr>
     <tr>
-      <td>클릭수</td>
-      <td>사용자가 검색 결과에서 실제로 사이트를 방문했는지 확인합니다.</td>
-      <td>AI 답변 이후에도 사용자가 더 자세한 정보를 위해 공식 페이지를 방문하는지 볼 수 있습니다.</td>
+      <th scope="row" data-label="기존 SEO 지표">클릭수</th>
+      <td data-label="확인 의미">사용자가 검색 결과에서 실제로 사이트를 방문했는지 확인합니다.</td>
+      <td data-label="AEO/GEO와의 연결">AI 답변 이후에도 사용자가 더 자세한 정보를 위해 공식 페이지를 방문하는지 볼 수 있습니다.</td>
     </tr>
     <tr>
-      <td>CTR</td>
-      <td>노출 대비 클릭 효율을 확인합니다.</td>
-      <td>AI 답변이 클릭을 대체하는 구간이 있는지 함께 해석할 수 있습니다.</td>
+      <th scope="row" data-label="기존 SEO 지표">CTR</th>
+      <td data-label="확인 의미">노출 대비 클릭 효율을 확인합니다.</td>
+      <td data-label="AEO/GEO와의 연결">AI 답변이 클릭을 대체하는 구간이 있는지 함께 해석할 수 있습니다.</td>
     </tr>
     <tr>
-      <td>평균 게재순위</td>
-      <td>검색 결과에서 페이지의 위치 변화를 확인합니다.</td>
-      <td>상위 노출 페이지가 AI 답변에서도 인용되는지 비교할 수 있습니다.</td>
+      <th scope="row" data-label="기존 SEO 지표">평균 게재순위</th>
+      <td data-label="확인 의미">검색 결과에서 페이지의 위치 변화를 확인합니다.</td>
+      <td data-label="AEO/GEO와의 연결">상위 노출 페이지가 AI 답변에서도 인용되는지 비교할 수 있습니다.</td>
     </tr>
     <tr>
-      <td>오가닉 세션</td>
-      <td>검색 유입이 사이트 방문으로 이어졌는지 확인합니다.</td>
-      <td>AI 검색 확산 이후 직접 유입, 브랜드 검색, 오가닉 유입의 변화를 함께 봐야 합니다.</td>
+      <th scope="row" data-label="기존 SEO 지표">오가닉 세션</th>
+      <td data-label="확인 의미">검색 유입이 사이트 방문으로 이어졌는지 확인합니다.</td>
+      <td data-label="AEO/GEO와의 연결">AI 검색 확산 이후 직접 유입, 브랜드 검색, 오가닉 유입의 변화를 함께 봐야 합니다.</td>
     </tr>
     <tr>
-      <td>전환</td>
-      <td>문의, 구매, 신청 등 비즈니스 성과를 확인합니다.</td>
-      <td>AI 답변 노출이 브랜드 신뢰와 후속 전환에 간접적으로 기여하는지 검토할 수 있습니다.</td>
+      <th scope="row" data-label="기존 SEO 지표">전환</th>
+      <td data-label="확인 의미">문의, 구매, 신청 등 비즈니스 성과를 확인합니다.</td>
+      <td data-label="AEO/GEO와의 연결">AI 답변 노출이 브랜드 신뢰와 후속 전환에 간접적으로 기여하는지 검토할 수 있습니다.</td>
     </tr>
   </tbody>
 </table>
@@ -86,49 +87,50 @@ cover:
 
 <p>AEO/GEO 리포트에서는 검색 결과의 클릭 성과뿐 아니라 AI 답변 안에서 브랜드와 콘텐츠가 어떻게 활용되는지를 확인해야 합니다.</p>
 
-<table>
+<table class="article-table table-stack table-action">
+  <caption>AEO/GEO 리포트에 추가해야 할 지표</caption>
   <thead>
     <tr>
-      <th>추가 지표</th>
-      <th>확인할 내용</th>
-      <th>리포트 해석 방향</th>
+      <th scope="col">추가 지표</th>
+      <th scope="col">확인할 내용</th>
+      <th scope="col">리포트 해석 방향</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>AI 답변 내 브랜드 언급</td>
-      <td>AI 답변에서 브랜드명, 제품명, 서비스명이 직접 언급되는지 확인합니다.</td>
-      <td>브랜드가 특정 주제의 후보로 인식되는지 볼 수 있습니다.</td>
+      <th scope="row" data-label="추가 지표">AI 답변 내 브랜드 언급</th>
+      <td data-label="확인할 내용">AI 답변에서 브랜드명, 제품명, 서비스명이 직접 언급되는지 확인합니다.</td>
+      <td data-label="리포트 해석 방향">브랜드가 특정 주제의 후보로 인식되는지 볼 수 있습니다.</td>
     </tr>
     <tr>
-      <td>Citations 여부</td>
-      <td>공식 사이트나 외부 콘텐츠가 답변의 출처로 표시되는지 확인합니다.</td>
-      <td>AI가 어떤 소스를 신뢰 가능한 근거로 선택했는지 파악할 수 있습니다.</td>
+      <th scope="row" data-label="추가 지표">Citations 여부</th>
+      <td data-label="확인할 내용">공식 사이트나 외부 콘텐츠가 답변의 출처로 표시되는지 확인합니다.</td>
+      <td data-label="리포트 해석 방향">AI가 어떤 소스를 신뢰 가능한 근거로 선택했는지 파악할 수 있습니다.</td>
     </tr>
     <tr>
-      <td>인용 URL</td>
-      <td>홈페이지, 카테고리, 블로그, FAQ, 리뷰 등 어떤 페이지가 인용되었는지 확인합니다.</td>
-      <td>AI가 선호하는 페이지 유형과 콘텐츠 구조를 분석할 수 있습니다.</td>
+      <th scope="row" data-label="추가 지표">인용 URL</th>
+      <td data-label="확인할 내용">홈페이지, 카테고리, 블로그, FAQ, 리뷰 등 어떤 페이지가 인용되었는지 확인합니다.</td>
+      <td data-label="리포트 해석 방향">AI가 선호하는 페이지 유형과 콘텐츠 구조를 분석할 수 있습니다.</td>
     </tr>
     <tr>
-      <td>질문 유형</td>
-      <td>정의형, 비교형, 추천형, 방법형, 지역형 질문 중 어디에서 노출되는지 확인합니다.</td>
-      <td>어떤 검색 의도에서 AEO/GEO 성과가 발생하는지 구분할 수 있습니다.</td>
+      <th scope="row" data-label="추가 지표">질문 유형</th>
+      <td data-label="확인할 내용">정의형, 비교형, 추천형, 방법형, 지역형 질문 중 어디에서 노출되는지 확인합니다.</td>
+      <td data-label="리포트 해석 방향">어떤 검색 의도에서 AEO/GEO 성과가 발생하는지 구분할 수 있습니다.</td>
     </tr>
     <tr>
-      <td>언어와 지역 조건</td>
-      <td>한국어, 영어, 일본어 등 질문 언어와 국가·지역 조건을 함께 기록합니다.</td>
-      <td>글로벌 콘텐츠와 로컬라이즈 콘텐츠의 역할을 비교할 수 있습니다.</td>
+      <th scope="row" data-label="추가 지표">언어와 지역 조건</th>
+      <td data-label="확인할 내용">한국어, 영어, 일본어 등 질문 언어와 국가·지역 조건을 함께 기록합니다.</td>
+      <td data-label="리포트 해석 방향">글로벌 콘텐츠와 로컬라이즈 콘텐츠의 역할을 비교할 수 있습니다.</td>
     </tr>
     <tr>
-      <td>외부 소스 비중</td>
-      <td>공식 사이트가 아닌 리뷰, 기사, 커뮤니티, 영상이 얼마나 인용되는지 확인합니다.</td>
-      <td>외부 신뢰도와 백링크 관리가 필요한 영역을 찾을 수 있습니다.</td>
+      <th scope="row" data-label="추가 지표">외부 소스 비중</th>
+      <td data-label="확인할 내용">공식 사이트가 아닌 리뷰, 기사, 커뮤니티, 영상이 얼마나 인용되는지 확인합니다.</td>
+      <td data-label="리포트 해석 방향">외부 신뢰도와 백링크 관리가 필요한 영역을 찾을 수 있습니다.</td>
     </tr>
     <tr>
-      <td>정보 일관성</td>
-      <td>AI 답변, 공식 사이트, 외부 콘텐츠의 브랜드 정보가 서로 일치하는지 확인합니다.</td>
-      <td>잘못된 정보나 오래된 설명이 AI 답변에 반영되는 리스크를 줄일 수 있습니다.</td>
+      <th scope="row" data-label="추가 지표">정보 일관성</th>
+      <td data-label="확인할 내용">AI 답변, 공식 사이트, 외부 콘텐츠의 브랜드 정보가 서로 일치하는지 확인합니다.</td>
+      <td data-label="리포트 해석 방향">잘못된 정보나 오래된 설명이 AI 답변에 반영되는 리스크를 줄일 수 있습니다.</td>
     </tr>
   </tbody>
 </table>
@@ -141,54 +143,55 @@ cover:
 
 <p>단순히 인용 여부만 기록하면 이후 분석이 어렵습니다. 최소한 질문, 언어, 지역, AI 서비스, 인용 도메인, 인용 URL, 공식 사이트 여부, 외부 콘텐츠 유형을 함께 기록해야 합니다.</p>
 
-<table>
+<table class="article-table table-stack">
+  <caption>Citations는 별도 시트로 관리하는 것이 좋다</caption>
   <thead>
     <tr>
-      <th>기록 항목</th>
-      <th>예시</th>
-      <th>확인 이유</th>
+      <th scope="col">기록 항목</th>
+      <th scope="col">예시</th>
+      <th scope="col">확인 이유</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>질문</td>
-      <td>초보자 러닝화 추천 기준은?</td>
-      <td>어떤 사용자 의도에서 인용이 발생했는지 확인합니다.</td>
+      <th scope="row" data-label="기록 항목">질문</th>
+      <td data-label="예시">초보자 러닝화 추천 기준은?</td>
+      <td data-label="확인 이유">어떤 사용자 의도에서 인용이 발생했는지 확인합니다.</td>
     </tr>
     <tr>
-      <td>질문 유형</td>
-      <td>추천형, 비교형, 방법형</td>
-      <td>성과가 강한 질문 패턴을 찾습니다.</td>
+      <th scope="row" data-label="기록 항목">질문 유형</th>
+      <td data-label="예시">추천형, 비교형, 방법형</td>
+      <td data-label="확인 이유">성과가 강한 질문 패턴을 찾습니다.</td>
     </tr>
     <tr>
-      <td>언어</td>
-      <td>한국어, 영어, 일본어</td>
-      <td>질문 언어에 따른 인용 소스 차이를 확인합니다.</td>
+      <th scope="row" data-label="기록 항목">언어</th>
+      <td data-label="예시">한국어, 영어, 일본어</td>
+      <td data-label="확인 이유">질문 언어에 따른 인용 소스 차이를 확인합니다.</td>
     </tr>
     <tr>
-      <td>지역</td>
-      <td>한국, 일본, 미국</td>
-      <td>시장별 로컬 소스의 영향을 확인합니다.</td>
+      <th scope="row" data-label="기록 항목">지역</th>
+      <td data-label="예시">한국, 일본, 미국</td>
+      <td data-label="확인 이유">시장별 로컬 소스의 영향을 확인합니다.</td>
     </tr>
     <tr>
-      <td>인용 도메인</td>
-      <td>공식 사이트, 미디어, 리뷰 사이트</td>
-      <td>AI가 어떤 출처를 신뢰하는지 확인합니다.</td>
+      <th scope="row" data-label="기록 항목">인용 도메인</th>
+      <td data-label="예시">공식 사이트, 미디어, 리뷰 사이트</td>
+      <td data-label="확인 이유">AI가 어떤 출처를 신뢰하는지 확인합니다.</td>
     </tr>
     <tr>
-      <td>인용 URL</td>
-      <td>카테고리 페이지, 블로그 글, FAQ 페이지</td>
-      <td>인용되는 페이지 유형을 분석합니다.</td>
+      <th scope="row" data-label="기록 항목">인용 URL</th>
+      <td data-label="예시">카테고리 페이지, 블로그 글, FAQ 페이지</td>
+      <td data-label="확인 이유">인용되는 페이지 유형을 분석합니다.</td>
     </tr>
     <tr>
-      <td>브랜드 언급 여부</td>
-      <td>언급 있음 / 없음</td>
-      <td>출처 인용과 브랜드 노출을 분리해서 봅니다.</td>
+      <th scope="row" data-label="기록 항목">브랜드 언급 여부</th>
+      <td data-label="예시">언급 있음 / 없음</td>
+      <td data-label="확인 이유">출처 인용과 브랜드 노출을 분리해서 봅니다.</td>
     </tr>
     <tr>
-      <td>정보 정확성</td>
-      <td>정확 / 일부 오류 / 오래된 정보</td>
-      <td>수정이 필요한 콘텐츠와 외부 정보를 찾습니다.</td>
+      <th scope="row" data-label="기록 항목">정보 정확성</th>
+      <td data-label="예시">정확 / 일부 오류 / 오래된 정보</td>
+      <td data-label="확인 이유">수정이 필요한 콘텐츠와 외부 정보를 찾습니다.</td>
     </tr>
   </tbody>
 </table>
@@ -216,39 +219,40 @@ cover:
 
 <p>AEO/GEO는 사이트 밖에서 발생하는 노출과 인용이 많기 때문에 GA4만으로 전체 성과를 설명하기 어렵습니다. 하지만 사용자가 AI 답변이나 검색 결과를 본 뒤 사이트에 들어왔을 때 어떤 행동을 하는지는 GA4에서 확인할 수 있습니다.</p>
 
-<table>
+<table class="article-table table-stack table-action">
+  <caption>GA4와 사이트 행동 데이터는 어떻게 봐야 할까?</caption>
   <thead>
     <tr>
-      <th>GA4 지표</th>
-      <th>확인할 내용</th>
-      <th>해석 방향</th>
+      <th scope="col">GA4 지표</th>
+      <th scope="col">확인할 내용</th>
+      <th scope="col">해석 방향</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>오가닉 유입</td>
-      <td>검색 유입 규모와 페이지별 방문 변화를 확인합니다.</td>
-      <td>SEO 성과의 기본 흐름을 봅니다.</td>
+      <th scope="row" data-label="GA4 지표">오가닉 유입</th>
+      <td data-label="확인할 내용">검색 유입 규모와 페이지별 방문 변화를 확인합니다.</td>
+      <td data-label="해석 방향">SEO 성과의 기본 흐름을 봅니다.</td>
     </tr>
     <tr>
-      <td>직접 유입</td>
-      <td>브랜드 인지 후 URL 직접 입력 또는 북마크 유입 가능성을 확인합니다.</td>
-      <td>AI 답변이나 외부 언급 이후 브랜드 인지가 늘었는지 보조적으로 봅니다.</td>
+      <th scope="row" data-label="GA4 지표">직접 유입</th>
+      <td data-label="확인할 내용">브랜드 인지 후 URL 직접 입력 또는 북마크 유입 가능성을 확인합니다.</td>
+      <td data-label="해석 방향">AI 답변이나 외부 언급 이후 브랜드 인지가 늘었는지 보조적으로 봅니다.</td>
     </tr>
     <tr>
-      <td>참여 시간</td>
-      <td>사용자가 페이지에서 실제로 내용을 확인했는지 봅니다.</td>
-      <td>답변형 콘텐츠가 사용자의 정보 탐색에 도움이 되는지 확인합니다.</td>
+      <th scope="row" data-label="GA4 지표">참여 시간</th>
+      <td data-label="확인할 내용">사용자가 페이지에서 실제로 내용을 확인했는지 봅니다.</td>
+      <td data-label="해석 방향">답변형 콘텐츠가 사용자의 정보 탐색에 도움이 되는지 확인합니다.</td>
     </tr>
     <tr>
-      <td>전환 이벤트</td>
-      <td>문의, 구매, 신청, 다운로드 등 핵심 행동을 확인합니다.</td>
-      <td>검색과 AI 노출이 실제 비즈니스 성과로 이어지는지 봅니다.</td>
+      <th scope="row" data-label="GA4 지표">전환 이벤트</th>
+      <td data-label="확인할 내용">문의, 구매, 신청, 다운로드 등 핵심 행동을 확인합니다.</td>
+      <td data-label="해석 방향">검색과 AI 노출이 실제 비즈니스 성과로 이어지는지 봅니다.</td>
     </tr>
     <tr>
-      <td>랜딩 페이지</td>
-      <td>어떤 페이지가 첫 진입점이 되는지 확인합니다.</td>
-      <td>AI 검색에서 인용될 가능성이 높은 콘텐츠와 실제 유입 페이지를 비교합니다.</td>
+      <th scope="row" data-label="GA4 지표">랜딩 페이지</th>
+      <td data-label="확인할 내용">어떤 페이지가 첫 진입점이 되는지 확인합니다.</td>
+      <td data-label="해석 방향">AI 검색에서 인용될 가능성이 높은 콘텐츠와 실제 유입 페이지를 비교합니다.</td>
     </tr>
   </tbody>
 </table>
@@ -275,44 +279,45 @@ cover:
 
 <p>AEO/GEO 지표를 처음부터 복잡하게 넣으면 리포트가 산만해질 수 있습니다. 기존 SEO 리포트 구조를 유지하면서 한 섹션씩 확장하는 방식이 현실적입니다.</p>
 
-<table>
+<table class="article-table table-stack table-action">
+  <caption>월간 SEO 리포트에 넣을 수 있는 구성 예시</caption>
   <thead>
     <tr>
-      <th>리포트 섹션</th>
-      <th>포함 지표</th>
-      <th>핵심 질문</th>
+      <th scope="col">리포트 섹션</th>
+      <th scope="col">포함 지표</th>
+      <th scope="col">핵심 질문</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>SEO 성과 요약</td>
-      <td>노출수, 클릭수, CTR, 평균 게재순위, 오가닉 세션</td>
-      <td>검색 성과는 전월 대비 좋아졌는가?</td>
+      <th scope="row" data-label="리포트 섹션">SEO 성과 요약</th>
+      <td data-label="포함 지표">노출수, 클릭수, CTR, 평균 게재순위, 오가닉 세션</td>
+      <td data-label="핵심 질문">검색 성과는 전월 대비 좋아졌는가?</td>
     </tr>
     <tr>
-      <td>콘텐츠 성과</td>
-      <td>상위 랜딩 페이지, 검색어 커버리지, 질문형 쿼리</td>
-      <td>어떤 콘텐츠가 사용자의 검색 의도를 충족하고 있는가?</td>
+      <th scope="row" data-label="리포트 섹션">콘텐츠 성과</th>
+      <td data-label="포함 지표">상위 랜딩 페이지, 검색어 커버리지, 질문형 쿼리</td>
+      <td data-label="핵심 질문">어떤 콘텐츠가 사용자의 검색 의도를 충족하고 있는가?</td>
     </tr>
     <tr>
-      <td>AEO/GEO 체크</td>
-      <td>AI 답변 내 브랜드 언급, Citations, 인용 URL</td>
-      <td>AI 답변에서 브랜드와 콘텐츠가 근거로 활용되고 있는가?</td>
+      <th scope="row" data-label="리포트 섹션">AEO/GEO 체크</th>
+      <td data-label="포함 지표">AI 답변 내 브랜드 언급, Citations, 인용 URL</td>
+      <td data-label="핵심 질문">AI 답변에서 브랜드와 콘텐츠가 근거로 활용되고 있는가?</td>
     </tr>
     <tr>
-      <td>언어·지역 분석</td>
-      <td>국가별 검색어, 로컬 콘텐츠 인용, 언어별 질문 테스트</td>
-      <td>시장별로 어떤 출처가 더 강하게 인식되는가?</td>
+      <th scope="row" data-label="리포트 섹션">언어·지역 분석</th>
+      <td data-label="포함 지표">국가별 검색어, 로컬 콘텐츠 인용, 언어별 질문 테스트</td>
+      <td data-label="핵심 질문">시장별로 어떤 출처가 더 강하게 인식되는가?</td>
     </tr>
     <tr>
-      <td>외부 신뢰도</td>
-      <td>백링크, 브랜드 언급, 공식 URL 연결, 정보 일관성</td>
-      <td>외부 콘텐츠가 브랜드를 신뢰할 수 있는 근거로 설명하고 있는가?</td>
+      <th scope="row" data-label="리포트 섹션">외부 신뢰도</th>
+      <td data-label="포함 지표">백링크, 브랜드 언급, 공식 URL 연결, 정보 일관성</td>
+      <td data-label="핵심 질문">외부 콘텐츠가 브랜드를 신뢰할 수 있는 근거로 설명하고 있는가?</td>
     </tr>
     <tr>
-      <td>다음 액션</td>
-      <td>FAQ 보완, 콘텐츠 업데이트, 외부 정보 수정, 내부 링크 개선</td>
-      <td>다음 달에 어떤 페이지와 질문을 우선 개선할 것인가?</td>
+      <th scope="row" data-label="리포트 섹션">다음 액션</th>
+      <td data-label="포함 지표">FAQ 보완, 콘텐츠 업데이트, 외부 정보 수정, 내부 링크 개선</td>
+      <td data-label="핵심 질문">다음 달에 어떤 페이지와 질문을 우선 개선할 것인가?</td>
     </tr>
   </tbody>
 </table>

@@ -1,13 +1,14 @@
 /* Home-only layout. Loaded after PaperMod and the shared article styles. */
-.home {
-  --home-paper: #faf9f6;
-  --home-ink: #242622;
-  --home-muted: #656861;
-  --home-blue: #45418a;
+body.home {
+  --home-paper: var(--bg);
+  --home-ink: var(--text);
+  --home-muted: var(--muted);
+  --home-blue: var(--accent);
   --home-blue-soft: #666196;
-  --home-line: #dedfd7;
-  --home-surface: #ffffff;
-  --home-note: #f0efe8;
+  --home-line: var(--line);
+  --home-surface: var(--surface);
+  --home-note: var(--surface-2);
+  line-height: 1.65;
   color: var(--home-ink);
   background: var(--home-paper);
   font-size: 16px;
@@ -15,16 +16,7 @@
   overflow-x: clip;
 }
 
-[data-theme="dark"] .home {
-  --home-paper: #1c1e1c;
-  --home-ink: #eeeee7;
-  --home-muted: #b0b3a8;
-  --home-blue: #b7b2eb;
-  --home-blue-soft: #b7b2eb;
-  --home-line: #3c4039;
-  --home-surface: #242723;
-  --home-note: #282b25;
-}
+[data-theme="dark"] .home { --home-blue-soft: var(--accent); }
 
 .home .main {
   max-width: none;

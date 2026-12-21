@@ -55,29 +55,30 @@ period: "2026.01.19-01.22"
   </dl>
 </div>
 
-<table class="work-log-wide work-log-insight-table">
+<table class="article-table table-stack table-worklog table-action">
+  <caption>업무별 진행 내용과 후속 판단</caption>
   <thead>
     <tr>
-      <th>검토 항목</th>
-      <th>확인한 내용</th>
-      <th>운영 판단</th>
+      <th scope="col">검토 항목</th>
+      <th scope="col">확인한 내용</th>
+      <th scope="col">운영 판단</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>메인 키워드</td>
-      <td>페이지 목적과 직접 연결되는 키워드 중심으로 재확인</td>
-      <td>페이지별 우선순위 기준으로 사용</td>
+      <th scope="row" data-label="검토 항목">메인 키워드</th>
+      <td data-label="확인한 내용">페이지 목적과 직접 연결되는 키워드 중심으로 재확인</td>
+      <td data-label="운영 판단">페이지별 우선순위 기준으로 사용</td>
     </tr>
     <tr>
-      <td>서브 키워드</td>
-      <td>유사·중복 표현이 섞인 항목 확인</td>
-      <td>대표 키워드 아래 보조 키워드로 통합</td>
+      <th scope="row" data-label="검토 항목">서브 키워드</th>
+      <td data-label="확인한 내용">유사·중복 표현이 섞인 항목 확인</td>
+      <td data-label="운영 판단">대표 키워드 아래 보조 키워드로 통합</td>
     </tr>
     <tr>
-      <td>정보형 키워드</td>
-      <td>전환 페이지보다 가이드 콘텐츠에 적합한 항목 확인</td>
-      <td>추가 콘텐츠 기획 후보로 분리</td>
+      <th scope="row" data-label="검토 항목">정보형 키워드</th>
+      <td data-label="확인한 내용">전환 페이지보다 가이드 콘텐츠에 적합한 항목 확인</td>
+      <td data-label="운영 판단">추가 콘텐츠 기획 후보로 분리</td>
     </tr>
   </tbody>
 </table>

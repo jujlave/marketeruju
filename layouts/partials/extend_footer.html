@@ -1,4 +1,8 @@
 {{- $naver := site.Params.naverAnalyticsSiteId | default "" -}}
+{{- if and .IsPage (eq .Section "blog") -}}
+{{- $dataScript := resources.Get "js/article-data.js" | resources.Minify | fingerprint -}}
+<script defer src="{{ $dataScript.RelPermalink }}" integrity="{{ $dataScript.Data.Integrity }}" crossorigin="anonymous"></script>
+{{- end -}}
 {{- if $naver }}
 <script type="text/javascript" src="//wcs.pstatic.net/wcslog.js"></script>
 <script type="text/javascript">

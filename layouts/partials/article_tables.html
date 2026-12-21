@@ -1,0 +1,12 @@
+{{- /* One scroll container per table, including chart data in details. */ -}}
+{{- $content := . -}}
+{{- range findRE `(?s)<table\b[^>]*>.*?</table>` $content -}}
+  {{- $table := . -}}
+  {{- $caption := "콘텐츠 데이터 표" -}}
+  {{- with findRE `(?s)<caption[^>]*>.*?</caption>` $table 1 -}}
+    {{- $caption = index . 0 | plainify | htmlUnescape -}}
+  {{- end -}}
+  {{- $wrapped := printf `<div class="article-table-frame"><p class="article-table-hint">표를 좌우로 밀어 전체 내용을 확인하세요.</p><div class="article-table-scroll" role="region" aria-label="%s" tabindex="0">%s</div></div>` ($caption | htmlEscape) $table -}}
+  {{- $content = replace $content $table $wrapped 1 -}}
+{{- end -}}
+{{- return ($content | safeHTML) -}}

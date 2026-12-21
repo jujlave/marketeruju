@@ -89,44 +89,45 @@ cover:
 
   <p>FAQ 질문을 수집할 때는 단순히 질문 수를 늘리는 것이 아니라, 페이지 목적과 사용자 의도에 맞는 질문을 선별해야 합니다.</p>
 
-  <table>
+  <table class="article-table table-stack table-action table-checklist">
+  <caption>FAQ 질문 수집 체크리스트</caption>
     <thead>
       <tr>
-        <th>수집 경로</th>
-        <th>확인할 내용</th>
-        <th>활용 방향</th>
+        <th scope="col">수집 경로</th>
+        <th scope="col">확인할 내용</th>
+        <th scope="col">활용 방향</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>Search Console</td>
-        <td>질문형 검색어, 롱테일 키워드, 클릭은 적지만 노출이 있는 검색어</td>
-        <td>검색 의도 기반 FAQ 구성</td>
+        <th scope="row" data-label="수집 경로">Search Console</th>
+        <td data-label="확인할 내용">질문형 검색어, 롱테일 키워드, 클릭은 적지만 노출이 있는 검색어</td>
+        <td data-label="활용 방향">검색 의도 기반 FAQ 구성</td>
       </tr>
       <tr>
-        <td>내부 검색어</td>
-        <td>사이트 안에서 사용자가 직접 검색한 단어</td>
-        <td>페이지 내 정보 부족 영역 보완</td>
+        <th scope="row" data-label="수집 경로">내부 검색어</th>
+        <td data-label="확인할 내용">사이트 안에서 사용자가 직접 검색한 단어</td>
+        <td data-label="활용 방향">페이지 내 정보 부족 영역 보완</td>
       </tr>
       <tr>
-        <td>고객 문의</td>
-        <td>상담, 이메일, 채팅, 댓글에서 반복되는 질문</td>
-        <td>전환 전 불안 요소 해소</td>
+        <th scope="row" data-label="수집 경로">고객 문의</th>
+        <td data-label="확인할 내용">상담, 이메일, 채팅, 댓글에서 반복되는 질문</td>
+        <td data-label="활용 방향">전환 전 불안 요소 해소</td>
       </tr>
       <tr>
-        <td>경쟁사 페이지</td>
-        <td>상위 페이지가 공통적으로 다루는 질문</td>
-        <td>주제 커버리지 보완</td>
+        <th scope="row" data-label="수집 경로">경쟁사 페이지</th>
+        <td data-label="확인할 내용">상위 페이지가 공통적으로 다루는 질문</td>
+        <td data-label="활용 방향">주제 커버리지 보완</td>
       </tr>
       <tr>
-        <td>커뮤니티와 리뷰</td>
-        <td>사용자가 실제 언어로 표현하는 고민과 비교 질문</td>
-        <td>로컬 표현과 사용자 맥락 반영</td>
+        <th scope="row" data-label="수집 경로">커뮤니티와 리뷰</th>
+        <td data-label="확인할 내용">사용자가 실제 언어로 표현하는 고민과 비교 질문</td>
+        <td data-label="활용 방향">로컬 표현과 사용자 맥락 반영</td>
       </tr>
       <tr>
-        <td>AI 검색 테스트</td>
-        <td>AI가 답변에서 반복적으로 다루는 하위 질문</td>
-        <td>AEO/GEO 대응 질문 설계</td>
+        <th scope="row" data-label="수집 경로">AI 검색 테스트</th>
+        <td data-label="확인할 내용">AI가 답변에서 반복적으로 다루는 하위 질문</td>
+        <td data-label="활용 방향">AEO/GEO 대응 질문 설계</td>
       </tr>
     </tbody>
   </table>
@@ -217,39 +218,40 @@ cover:
 
   <h2>FAQ 적용 후 확인 체크리스트</h2>
 
-  <table>
+  <table class="article-table table-stack table-checklist">
+  <caption>FAQ 적용 후 확인 체크리스트</caption>
     <thead>
       <tr>
-        <th>점검 항목</th>
-        <th>확인 방법</th>
-        <th>주의사항</th>
+        <th scope="col">점검 항목</th>
+        <th scope="col">확인 방법</th>
+        <th scope="col">주의사항</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>질문과 답변 노출 여부</td>
-        <td>실제 페이지에서 FAQ가 사용자에게 보이는지 확인합니다.</td>
-        <td>보이지 않는 콘텐츠만 마크업하지 않아야 합니다.</td>
+        <th scope="row" data-label="점검 항목">질문과 답변 노출 여부</th>
+        <td data-label="확인 방법">실제 페이지에서 FAQ가 사용자에게 보이는지 확인합니다.</td>
+        <td data-label="주의사항">보이지 않는 콘텐츠만 마크업하지 않아야 합니다.</td>
       </tr>
       <tr>
-        <td>Microdata 문법</td>
-        <td>Schema Markup Validator로 FAQPage, Question, Answer 구조를 확인합니다.</td>
-        <td>속성 중첩이 잘못되면 구조를 제대로 인식하기 어렵습니다.</td>
+        <th scope="row" data-label="점검 항목">Microdata 문법</th>
+        <td data-label="확인 방법">Schema Markup Validator로 FAQPage, Question, Answer 구조를 확인합니다.</td>
+        <td data-label="주의사항">속성 중첩이 잘못되면 구조를 제대로 인식하기 어렵습니다.</td>
       </tr>
       <tr>
-        <td>Google 인식 여부</td>
-        <td>Rich Results Test와 URL 검사 도구를 함께 확인합니다.</td>
-        <td>FAQ 리치 결과 노출 여부와 콘텐츠 가치는 분리해서 봐야 합니다.</td>
+        <th scope="row" data-label="점검 항목">Google 인식 여부</th>
+        <td data-label="확인 방법">Rich Results Test와 URL 검사 도구를 함께 확인합니다.</td>
+        <td data-label="주의사항">FAQ 리치 결과 노출 여부와 콘텐츠 가치는 분리해서 봐야 합니다.</td>
       </tr>
       <tr>
-        <td>색인 상태</td>
-        <td>Search Console URL 검사 도구에서 색인 가능 여부를 확인합니다.</td>
-        <td>noindex, robots.txt 차단, canonical 오류를 함께 점검해야 합니다.</td>
+        <th scope="row" data-label="점검 항목">색인 상태</th>
+        <td data-label="확인 방법">Search Console URL 검사 도구에서 색인 가능 여부를 확인합니다.</td>
+        <td data-label="주의사항">noindex, robots.txt 차단, canonical 오류를 함께 점검해야 합니다.</td>
       </tr>
       <tr>
-        <td>성과 변화</td>
-        <td>Search Console 성과 보고서에서 URL 단위로 전후 데이터를 비교합니다.</td>
-        <td>최소 몇 주 단위로 노출수, 클릭수, 검색어 확장을 확인하는 것이 좋습니다.</td>
+        <th scope="row" data-label="점검 항목">성과 변화</th>
+        <td data-label="확인 방법">Search Console 성과 보고서에서 URL 단위로 전후 데이터를 비교합니다.</td>
+        <td data-label="주의사항">최소 몇 주 단위로 노출수, 클릭수, 검색어 확장을 확인하는 것이 좋습니다.</td>
       </tr>
     </tbody>
   </table>

@@ -28,7 +28,7 @@
     {{- end -}}
 {{- end -}}
 
-<body{{ if $bodyClass }} class="{{ $bodyClass }}"{{ end }} id="top">
+<body class="site-editorial{{ if not .IsHome }} site-inner{{ end }}{{ if $bodyClass }} {{ $bodyClass }}{{ end }}" id="top">
     {{- if site.Params.gtmId }}
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ site.Params.gtmId }}"

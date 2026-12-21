@@ -55,29 +55,30 @@ period: "2026.01.26-01.29"
   </dl>
 </div>
 
-<table class="work-log-wide work-log-insight-table">
+<table class="article-table table-stack table-worklog table-action">
+  <caption>업무별 진행 내용과 후속 판단</caption>
   <thead>
     <tr>
-      <th>검토 항목</th>
-      <th>확인한 내용</th>
-      <th>운영 판단</th>
+      <th scope="col">검토 항목</th>
+      <th scope="col">확인한 내용</th>
+      <th scope="col">운영 판단</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>표현 품질</td>
-      <td>직역투와 어색한 문장 흐름 확인</td>
-      <td>상위 페이지부터 수동 보정</td>
+      <th scope="row" data-label="검토 항목">표현 품질</th>
+      <td data-label="확인한 내용">직역투와 어색한 문장 흐름 확인</td>
+      <td data-label="운영 판단">상위 페이지부터 수동 보정</td>
     </tr>
     <tr>
-      <td>트래픽 변화</td>
-      <td>일부 저트래픽 페이지에서 1~5% 상승 흐름 확인</td>
-      <td>단기 상승보다 지속 추이를 기준으로 판단</td>
+      <th scope="row" data-label="검토 항목">트래픽 변화</th>
+      <td data-label="확인한 내용">일부 저트래픽 페이지에서 1~5% 상승 흐름 확인</td>
+      <td data-label="운영 판단">단기 상승보다 지속 추이를 기준으로 판단</td>
     </tr>
     <tr>
-      <td>검수 기준</td>
-      <td>AI 출력물의 반복 오류 유형 확인</td>
-      <td>프롬프트와 QA 체크리스트에 반영</td>
+      <th scope="row" data-label="검토 항목">검수 기준</th>
+      <td data-label="확인한 내용">AI 출력물의 반복 오류 유형 확인</td>
+      <td data-label="운영 판단">프롬프트와 QA 체크리스트에 반영</td>
     </tr>
   </tbody>
 </table>

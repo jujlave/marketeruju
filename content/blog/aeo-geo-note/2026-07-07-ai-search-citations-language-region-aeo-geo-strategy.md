@@ -44,34 +44,35 @@ cover:
 
   <p>SEO에서는 특정 키워드에 대해 페이지가 검색 결과 상단에 노출되는지가 주요 성과 지표가 됩니다. 반면 AI 검색에서는 상위 노출만으로 충분하지 않을 수 있습니다. AI가 답변을 생성하는 과정에서 어떤 페이지를 참고하고, 어떤 출처를 사용자에게 보여주는지가 별도의 확인 지점이 되기 때문입니다.</p>
 
-  <table>
+  <table class="article-table table-stack">
+  <caption>SEO 노출과 AI Citations의 차이</caption>
     <thead>
       <tr>
-        <th>구분</th>
-        <th>SEO 관점</th>
-        <th>AEO/GEO 관점</th>
+        <th scope="col">구분</th>
+        <th scope="col">SEO 관점</th>
+        <th scope="col">AEO/GEO 관점</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>주요 목표</td>
-        <td>검색 결과 상위 노출과 클릭 유도</td>
-        <td>AI 답변 내 브랜드 언급과 출처 인용</td>
+        <th scope="row" data-label="구분">주요 목표</th>
+        <td data-label="SEO 관점">검색 결과 상위 노출과 클릭 유도</td>
+        <td data-label="AEO/GEO 관점">AI 답변 내 브랜드 언급과 출처 인용</td>
       </tr>
       <tr>
-        <td>성과 지표</td>
-        <td>순위, 노출수, 클릭수, CTR</td>
-        <td>브랜드 언급, 인용 도메인, 인용 페이지, 답변 내 위치</td>
+        <th scope="row" data-label="구분">성과 지표</th>
+        <td data-label="SEO 관점">순위, 노출수, 클릭수, CTR</td>
+        <td data-label="AEO/GEO 관점">브랜드 언급, 인용 도메인, 인용 페이지, 답변 내 위치</td>
       </tr>
       <tr>
-        <td>사용자 경험</td>
-        <td>검색 결과 목록에서 사용자가 직접 페이지 선택</td>
-        <td>AI가 요약 답변을 먼저 제공하고 일부 출처를 함께 제시</td>
+        <th scope="row" data-label="구분">사용자 경험</th>
+        <td data-label="SEO 관점">검색 결과 목록에서 사용자가 직접 페이지 선택</td>
+        <td data-label="AEO/GEO 관점">AI가 요약 답변을 먼저 제공하고 일부 출처를 함께 제시</td>
       </tr>
       <tr>
-        <td>콘텐츠 평가 기준</td>
-        <td>검색 의도 충족, 페이지 품질, 기술 SEO, 링크 신호</td>
-        <td>답변 근거로 활용하기 쉬운 명확성, 신뢰도, 구조, 출처성</td>
+        <th scope="row" data-label="구분">콘텐츠 평가 기준</th>
+        <td data-label="SEO 관점">검색 의도 충족, 페이지 품질, 기술 SEO, 링크 신호</td>
+        <td data-label="AEO/GEO 관점">답변 근거로 활용하기 쉬운 명확성, 신뢰도, 구조, 출처성</td>
       </tr>
     </tbody>
   </table>
@@ -106,29 +107,30 @@ cover:
 
   <p>언어와 지역은 서로 연결되어 있지만 같은 개념은 아닙니다. 언어는 콘텐츠가 어떤 언어로 작성되어 있는지를 의미하고, 지역은 사용자의 위치나 시장 맥락을 의미합니다.</p>
 
-  <table>
+  <table class="article-table table-stack">
+  <caption>언어와 지역은 왜 분리해서 봐야 할까?</caption>
     <thead>
       <tr>
-        <th>구분</th>
-        <th>의미</th>
-        <th>예시</th>
+        <th scope="col">구분</th>
+        <th scope="col">의미</th>
+        <th scope="col">예시</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>언어</td>
-        <td>콘텐츠 또는 질문이 작성된 언어</td>
-        <td>한국어, 영어, 일본어, 중국어</td>
+        <th scope="row" data-label="구분">언어</th>
+        <td data-label="의미">콘텐츠 또는 질문이 작성된 언어</td>
+        <td data-label="예시">한국어, 영어, 일본어, 중국어</td>
       </tr>
       <tr>
-        <td>지역</td>
-        <td>사용자 또는 검색 결과가 기준으로 삼는 시장</td>
-        <td>한국, 미국, 일본, 대만</td>
+        <th scope="row" data-label="구분">지역</th>
+        <td data-label="의미">사용자 또는 검색 결과가 기준으로 삼는 시장</td>
+        <td data-label="예시">한국, 미국, 일본, 대만</td>
       </tr>
       <tr>
-        <td>언어-지역 조합</td>
-        <td>특정 시장에서 사용되는 특정 언어 조건</td>
-        <td>한국-한국어, 한국-영어, 일본-일본어, 대만-번체 중국어</td>
+        <th scope="row" data-label="구분">언어-지역 조합</th>
+        <td data-label="의미">특정 시장에서 사용되는 특정 언어 조건</td>
+        <td data-label="예시">한국-한국어, 한국-영어, 일본-일본어, 대만-번체 중국어</td>
       </tr>
     </tbody>
   </table>
@@ -147,39 +149,40 @@ cover:
 
   <p>따라서 Citations 분석에서는 단순히 어떤 도메인이 인용되었는지만 확인해서는 부족합니다. 동일한 브랜드 내에서도 글로벌 페이지, 로컬 공식 페이지, 외부 로컬 콘텐츠가 각각 어떤 조건에서 인용되는지 비교해야 합니다.</p>
 
-  <table>
+  <table class="article-table table-stack">
+  <caption>실무 데이터에서 확인한 언어·지역 적합성의 영향</caption>
     <thead>
       <tr>
-        <th>비교 항목</th>
-        <th>확인 기준</th>
-        <th>Citation 관점의 의미</th>
+        <th scope="col">비교 항목</th>
+        <th scope="col">확인 기준</th>
+        <th scope="col">Citation 관점의 의미</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>도메인 신뢰도</td>
-        <td>공식 사이트, 글로벌 브랜드 도메인, 신뢰도 높은 외부 매체인지 확인합니다.</td>
-        <td>AI가 답변의 근거로 활용할 수 있는 기본 신뢰도를 형성합니다.</td>
+        <th scope="row" data-label="비교 항목">도메인 신뢰도</th>
+        <td data-label="확인 기준">공식 사이트, 글로벌 브랜드 도메인, 신뢰도 높은 외부 매체인지 확인합니다.</td>
+        <td data-label="Citation 관점의 의미">AI가 답변의 근거로 활용할 수 있는 기본 신뢰도를 형성합니다.</td>
       </tr>
       <tr>
-        <td>언어 적합성</td>
-        <td>사용자 질문과 콘텐츠 언어가 일치하는지 확인합니다.</td>
-        <td>질문 언어와 콘텐츠 언어가 가까울수록 답변 근거로 선택될 가능성이 높아질 수 있습니다.</td>
+        <th scope="row" data-label="비교 항목">언어 적합성</th>
+        <td data-label="확인 기준">사용자 질문과 콘텐츠 언어가 일치하는지 확인합니다.</td>
+        <td data-label="Citation 관점의 의미">질문 언어와 콘텐츠 언어가 가까울수록 답변 근거로 선택될 가능성이 높아질 수 있습니다.</td>
       </tr>
       <tr>
-        <td>지역 적합성</td>
-        <td>콘텐츠가 특정 국가나 시장의 정보, 제품, 가격, 서비스 범위를 반영하는지 확인합니다.</td>
-        <td>지역성이 포함된 질문에서는 글로벌 콘텐츠보다 로컬 콘텐츠가 더 적합한 근거가 될 수 있습니다.</td>
+        <th scope="row" data-label="비교 항목">지역 적합성</th>
+        <td data-label="확인 기준">콘텐츠가 특정 국가나 시장의 정보, 제품, 가격, 서비스 범위를 반영하는지 확인합니다.</td>
+        <td data-label="Citation 관점의 의미">지역성이 포함된 질문에서는 글로벌 콘텐츠보다 로컬 콘텐츠가 더 적합한 근거가 될 수 있습니다.</td>
       </tr>
       <tr>
-        <td>콘텐츠 구조</td>
-        <td>정의, FAQ, 비교표, 단계별 설명 등 AI가 요약하기 쉬운 구조인지 확인합니다.</td>
-        <td>구조가 명확할수록 AI 답변에 활용되거나 인용될 가능성이 높아질 수 있습니다.</td>
+        <th scope="row" data-label="비교 항목">콘텐츠 구조</th>
+        <td data-label="확인 기준">정의, FAQ, 비교표, 단계별 설명 등 AI가 요약하기 쉬운 구조인지 확인합니다.</td>
+        <td data-label="Citation 관점의 의미">구조가 명확할수록 AI 답변에 활용되거나 인용될 가능성이 높아질 수 있습니다.</td>
       </tr>
       <tr>
-        <td>정보 일관성</td>
-        <td>글로벌 페이지와 로컬 페이지의 제품명, 브랜드명, 가격, 서비스 설명이 충돌하지 않는지 확인합니다.</td>
-        <td>정보가 일관될수록 브랜드와 페이지가 하나의 신뢰 가능한 출처로 인식되기 쉽습니다.</td>
+        <th scope="row" data-label="비교 항목">정보 일관성</th>
+        <td data-label="확인 기준">글로벌 페이지와 로컬 페이지의 제품명, 브랜드명, 가격, 서비스 설명이 충돌하지 않는지 확인합니다.</td>
+        <td data-label="Citation 관점의 의미">정보가 일관될수록 브랜드와 페이지가 하나의 신뢰 가능한 출처로 인식되기 쉽습니다.</td>
       </tr>
     </tbody>
   </table>
@@ -192,45 +195,46 @@ cover:
 
   <p>Citations 데이터를 확인할 때는 단순히 어떤 도메인이 몇 번 인용되었는지만 보는 것보다, 인용이 발생한 언어와 지역 조건을 함께 확인해야 합니다.</p>
 
-  <table>
+  <table class="article-table table-stack table-definition table-checklist">
+  <caption>Citations 분석 시 확인해야 할 항목</caption>
     <thead>
       <tr>
-        <th>체크 항목</th>
-        <th>확인 기준</th>
+        <th scope="col">체크 항목</th>
+        <th scope="col">확인 기준</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>질문 언어</td>
-        <td>사용자 질문이 한국어, 영어, 일본어 등 어떤 언어로 입력되었는지 확인합니다.</td>
+        <th scope="row" data-label="체크 항목">질문 언어</th>
+        <td data-label="확인 기준">사용자 질문이 한국어, 영어, 일본어 등 어떤 언어로 입력되었는지 확인합니다.</td>
       </tr>
       <tr>
-        <td>지역 설정</td>
-        <td>AI 검색 또는 분석 도구에서 어떤 국가·지역 기준으로 결과를 확인했는지 확인합니다.</td>
+        <th scope="row" data-label="체크 항목">지역 설정</th>
+        <td data-label="확인 기준">AI 검색 또는 분석 도구에서 어떤 국가·지역 기준으로 결과를 확인했는지 확인합니다.</td>
       </tr>
       <tr>
-        <td>인용 도메인</td>
-        <td>공식 사이트, 외부 매체, 커뮤니티, 영상 플랫폼 등 어떤 도메인이 인용되었는지 확인합니다.</td>
+        <th scope="row" data-label="체크 항목">인용 도메인</th>
+        <td data-label="확인 기준">공식 사이트, 외부 매체, 커뮤니티, 영상 플랫폼 등 어떤 도메인이 인용되었는지 확인합니다.</td>
       </tr>
       <tr>
-        <td>인용 페이지 유형</td>
-        <td>홈페이지, 카테고리 페이지, 블로그, FAQ, 리뷰, 비교 콘텐츠 등 어떤 페이지가 인용되었는지 확인합니다.</td>
+        <th scope="row" data-label="체크 항목">인용 페이지 유형</th>
+        <td data-label="확인 기준">홈페이지, 카테고리 페이지, 블로그, FAQ, 리뷰, 비교 콘텐츠 등 어떤 페이지가 인용되었는지 확인합니다.</td>
       </tr>
       <tr>
-        <td>브랜드 언급 여부</td>
-        <td>답변 안에서 브랜드명이 직접 언급되었는지, 또는 출처로만 표시되었는지 확인합니다.</td>
+        <th scope="row" data-label="체크 항목">브랜드 언급 여부</th>
+        <td data-label="확인 기준">답변 안에서 브랜드명이 직접 언급되었는지, 또는 출처로만 표시되었는지 확인합니다.</td>
       </tr>
       <tr>
-        <td>공식 URL 포함 여부</td>
-        <td>외부 콘텐츠가 브랜드를 언급할 때 공식 URL을 함께 포함하고 있는지 확인합니다.</td>
+        <th scope="row" data-label="체크 항목">공식 URL 포함 여부</th>
+        <td data-label="확인 기준">외부 콘텐츠가 브랜드를 언급할 때 공식 URL을 함께 포함하고 있는지 확인합니다.</td>
       </tr>
       <tr>
-        <td>로컬 소스 비중</td>
-        <td>네이버, 티스토리, 유튜브, 지역 매체 등 로컬 플랫폼이 얼마나 인용되는지 확인합니다.</td>
+        <th scope="row" data-label="체크 항목">로컬 소스 비중</th>
+        <td data-label="확인 기준">네이버, 티스토리, 유튜브, 지역 매체 등 로컬 플랫폼이 얼마나 인용되는지 확인합니다.</td>
       </tr>
       <tr>
-        <td>정보 일관성</td>
-        <td>인용된 외부 콘텐츠의 정보가 공식 사이트의 설명과 일치하는지 확인합니다.</td>
+        <th scope="row" data-label="체크 항목">정보 일관성</th>
+        <td data-label="확인 기준">인용된 외부 콘텐츠의 정보가 공식 사이트의 설명과 일치하는지 확인합니다.</td>
       </tr>
     </tbody>
   </table>
@@ -253,37 +257,38 @@ cover:
 
   <p>다국어·다지역 사이트를 운영한다면 Citation 분석은 언어와 지역을 함께 나누어 진행하는 것이 좋습니다.</p>
 
-  <table>
+  <table class="article-table table-stack table-definition table-checklist">
+  <caption>언어-지역 기반 Citation 체크리스트</caption>
     <thead>
       <tr>
-        <th>점검 영역</th>
-        <th>확인 질문</th>
+        <th scope="col">점검 영역</th>
+        <th scope="col">확인 질문</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>한국어-한국</td>
-        <td>한국어 질문에서 국내 공식 사이트와 로컬 플랫폼 콘텐츠가 인용되고 있는가?</td>
+        <th scope="row" data-label="점검 영역">한국어-한국</th>
+        <td data-label="확인 질문">한국어 질문에서 국내 공식 사이트와 로컬 플랫폼 콘텐츠가 인용되고 있는가?</td>
       </tr>
       <tr>
-        <td>영어-한국</td>
-        <td>한국에 관심 있는 외국인 사용자의 영어 질문에서 한국 관련 공식 페이지가 인용되고 있는가?</td>
+        <th scope="row" data-label="점검 영역">영어-한국</th>
+        <td data-label="확인 질문">한국에 관심 있는 외국인 사용자의 영어 질문에서 한국 관련 공식 페이지가 인용되고 있는가?</td>
       </tr>
       <tr>
-        <td>영어-글로벌</td>
-        <td>글로벌 영어 질문에서 본사 또는 글로벌 공식 콘텐츠가 주로 인용되고 있는가?</td>
+        <th scope="row" data-label="점검 영역">영어-글로벌</th>
+        <td data-label="확인 질문">글로벌 영어 질문에서 본사 또는 글로벌 공식 콘텐츠가 주로 인용되고 있는가?</td>
       </tr>
       <tr>
-        <td>일본어-일본</td>
-        <td>일본어 질문에서 일본 공식 사이트와 일본 로컬 소스가 인용되고 있는가?</td>
+        <th scope="row" data-label="점검 영역">일본어-일본</th>
+        <td data-label="확인 질문">일본어 질문에서 일본 공식 사이트와 일본 로컬 소스가 인용되고 있는가?</td>
       </tr>
       <tr>
-        <td>중국어-대만</td>
-        <td>번체 중국어 질문에서 대만 시장에 맞는 콘텐츠가 인용되고 있는가?</td>
+        <th scope="row" data-label="점검 영역">중국어-대만</th>
+        <td data-label="확인 질문">번체 중국어 질문에서 대만 시장에 맞는 콘텐츠가 인용되고 있는가?</td>
       </tr>
       <tr>
-        <td>중국어-중국</td>
-        <td>간체 중국어 질문에서 중국 시장에 맞는 별도 콘텐츠가 인용되고 있는가?</td>
+        <th scope="row" data-label="점검 영역">중국어-중국</th>
+        <td data-label="확인 질문">간체 중국어 질문에서 중국 시장에 맞는 별도 콘텐츠가 인용되고 있는가?</td>
       </tr>
     </tbody>
   </table>

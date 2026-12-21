@@ -75,29 +75,30 @@ period: "2026.07.20-07.24"
   </dl>
 </div>
 
-<table class="work-log-wide work-log-insight-table">
+<table class="article-table table-stack table-worklog table-action">
+  <caption>업무별 진행 내용과 후속 판단</caption>
   <thead>
     <tr>
-      <th>작업 영역</th>
-      <th>완료한 내용</th>
-      <th>후속 판단</th>
+      <th scope="col">작업 영역</th>
+      <th scope="col">완료한 내용</th>
+      <th scope="col">후속 판단</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>한국 이커머스</td>
-      <td>미팅 일정 확인, PLP 확인, 캠페인 카피 전달, 블로그 수정·업데이트 완료</td>
-      <td>PLP별 전달 상태와 실제 반영 상태를 분리해 관리</td>
+      <th scope="row" data-label="작업 영역">한국 이커머스</th>
+      <td data-label="완료한 내용">미팅 일정 확인, PLP 확인, 캠페인 카피 전달, 블로그 수정·업데이트 완료</td>
+      <td data-label="후속 판단">PLP별 전달 상태와 실제 반영 상태를 분리해 관리</td>
     </tr>
     <tr>
-      <td>일본 이커머스</td>
-      <td>블로그 정리·전달, 데이터 파일 정리, 주간 클릭과 월간 검색량 업데이트 완료</td>
-      <td>AI Overview 노출 확인은 별도 모니터링 방식으로 검토</td>
+      <th scope="row" data-label="작업 영역">일본 이커머스</th>
+      <td data-label="완료한 내용">블로그 정리·전달, 데이터 파일 정리, 주간 클릭과 월간 검색량 업데이트 완료</td>
+      <td data-label="후속 판단">AI Overview 노출 확인은 별도 모니터링 방식으로 검토</td>
     </tr>
     <tr>
-      <td>성형외과</td>
-      <td>4주차 콘텐츠 등록·보고, 8월 키워드 선정, 문구 제안안과 질문 리스트 전달 완료</td>
-      <td>메디컬 투어 콘텐츠와 이미지 작업은 차주 진행</td>
+      <th scope="row" data-label="작업 영역">성형외과</th>
+      <td data-label="완료한 내용">4주차 콘텐츠 등록·보고, 8월 키워드 선정, 문구 제안안과 질문 리스트 전달 완료</td>
+      <td data-label="후속 판단">메디컬 투어 콘텐츠와 이미지 작업은 차주 진행</td>
     </tr>
   </tbody>
 </table>

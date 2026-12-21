@@ -1,0 +1,110 @@
+/* Portfolio uses the same paper, rules, and typography as the notes. */
+.site-inner:has(.portfolio-page) .main { max-width: 1200px; }
+.site-inner:has(.portfolio-page) .main > .page-header { display: none; }
+.site-inner .portfolio-page { color: var(--text); font-family: var(--font-body); font-size: 16px; }
+.site-inner .portfolio-page * { box-sizing: border-box; }
+.site-inner .portfolio-page .portfolio-side-nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 32px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+.site-inner .portfolio-page .portfolio-side-nav a { color: var(--muted); font-size: 12px; text-decoration: none; }
+.site-inner .portfolio-page .portfolio-side-nav a.is-active { color: var(--accent); text-decoration: underline; text-underline-offset: 5px; }
+.site-inner .portfolio-page .portfolio-hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr); align-items: center; gap: 56px; margin-bottom: 56px; padding: 24px 0 56px; border-bottom: 1px solid var(--line); }
+.site-inner .portfolio-page .eyebrow,
+.site-inner .portfolio-page .section-label,
+.site-inner .portfolio-page .project-index { margin: 0 0 16px; color: var(--muted); font-size: 11px; font-weight: 600; line-height: 1.6; letter-spacing: .1em; }
+.site-inner .portfolio-page .portfolio-hero h1 { margin: 0; font-size: clamp(34px, 4vw, 48px) !important; font-weight: 750; line-height: 1.4; letter-spacing: -.045em; }
+.site-inner .portfolio-page .portfolio-hero h1 em { color: var(--accent); font-style: normal; }
+.site-inner .portfolio-page .hero-description { max-width: 640px; margin: 24px 0 0; color: var(--muted); font-size: 16px; line-height: 1.8; }
+.site-inner .portfolio-page .hero-tags,
+.site-inner .portfolio-page .project-tags { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 24px; }
+.site-inner .portfolio-page .hero-tags span,
+.site-inner .portfolio-page .project-tags span { color: var(--muted); font-size: 12px; }
+.site-inner .portfolio-page .hero-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding: 28px; border-top: 3px solid var(--accent); background: var(--surface-2); }
+.site-inner .portfolio-page .hero-metrics strong { display: block; color: var(--accent); font-size: 23px; line-height: 1.4; overflow-wrap: anywhere; }
+.site-inner .portfolio-page .hero-metrics span { display: block; margin-top: 8px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.site-inner .portfolio-page .portfolio-section { margin-bottom: 64px; scroll-margin-top: 140px; }
+.site-inner .portfolio-page .section-head { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 12px; margin-bottom: 28px; }
+.site-inner .portfolio-page .section-no { margin: 2px 0 0; color: var(--accent); font-size: 12px; }
+.site-inner .portfolio-page .section-label { margin-bottom: 10px; }
+.site-inner .portfolio-page .section-head h2 { margin: 0; font-size: 28px !important; line-height: 1.5; letter-spacing: -.03em; }
+.site-inner .portfolio-page .about-panel,
+.site-inner .portfolio-page .timeline,
+.site-inner .portfolio-page .project-list,
+.site-inner .portfolio-page .work-grid,
+.site-inner .portfolio-page .skills-grid { margin-left: 48px; }
+.site-inner .portfolio-page .about-lead { max-width: 850px; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.85; }
+.site-inner .portfolio-page .principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+.site-inner .portfolio-page .principles strong { display: block; margin-bottom: 12px; color: var(--accent); font-size: 11px; }
+.site-inner .portfolio-page .principles span { font-size: 16px; font-weight: 650; }
+.site-inner .portfolio-page .principles p { margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
+.site-inner .portfolio-page .timeline { border-top: 1px solid var(--line); }
+.site-inner .portfolio-page .timeline article { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 28px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+.site-inner .portfolio-page .period { color: var(--accent); font-size: 12px; }
+.site-inner .portfolio-page .career-body h3 { margin: 0 0 12px; font-size: 20px !important; }
+.site-inner .portfolio-page .career-body h3 small { display: block; margin-top: 6px; color: var(--muted); font-size: 13px; font-weight: 400; }
+.site-inner .portfolio-page .career-body > p { margin: 0 0 16px; font-size: 15px; }
+.site-inner .portfolio-page .career-body ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 28px; margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; line-height: 1.75; }
+.site-inner .portfolio-page .career-body li { margin: 0; }
+.site-inner .portfolio-page .current-badge { float: right; color: var(--accent); font-size: 10px; letter-spacing: .08em; }
+.site-inner .portfolio-page .project-list { display: grid; gap: 32px; }
+.site-inner .portfolio-page .project-card { min-width: 0; padding: 28px 0 0; border-top: 1px solid var(--line); }
+.site-inner .portfolio-page .project-top { display: grid; grid-template-columns: minmax(0, 1fr) 180px; align-items: start; gap: 32px; }
+.site-inner .portfolio-page .project-card h3 { margin: 0; font-size: 24px !important; line-height: 1.5; }
+.site-inner .portfolio-page .project-summary { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
+.site-inner .portfolio-page .result-box { padding: 20px; border-left: 2px solid var(--accent); background: var(--surface-2); }
+.site-inner .portfolio-page .result-box strong { display: block; color: var(--accent); font-size: 26px; line-height: 1.4; }
+.site-inner .portfolio-page .result-box span { display: block; margin-top: 10px; color: var(--text); font-size: 12px; line-height: 1.6; }
+.site-inner .portfolio-page .result-box small { display: block; margin-top: 8px; color: var(--muted); font-size: 11px; }
+.site-inner .portfolio-page .result-box.system strong { font-size: 22px; }
+.site-inner .portfolio-page .project-grid { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: 32px; margin-top: 28px; }
+.site-inner .portfolio-page .project-grid h4 { margin: 0 0 12px; color: var(--accent); font-size: 11px !important; letter-spacing: .08em; }
+.site-inner .portfolio-page .project-grid p,
+.site-inner .portfolio-page .project-grid ul { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.site-inner .portfolio-page .project-grid ul { padding-left: 18px; }
+.site-inner .portfolio-page .project-grid li + li { margin-top: 6px; }
+.site-inner .portfolio-page .automation-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; padding: 20px; border-radius: 4px; background: var(--surface-2); }
+.site-inner .portfolio-page .automation-flow span { color: var(--text); font-size: 12px; }
+.site-inner .portfolio-page .automation-flow b { color: var(--accent); }
+.site-inner .portfolio-page .work-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.site-inner .portfolio-page .work-grid article { min-width: 0; padding-top: 20px; border-top: 1px solid var(--line); }
+.site-inner .portfolio-page .work-grid span { color: var(--accent); font-size: 12px; }
+.site-inner .portfolio-page .work-grid h3 { margin: 20px 0 12px; font-size: 18px !important; }
+.site-inner .portfolio-page .work-grid p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.site-inner .portfolio-page .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.site-inner .portfolio-page .skills-grid > div { padding-top: 20px; border-top: 1px solid var(--line); }
+.site-inner .portfolio-page .skills-grid h3 { margin: 0 0 12px; font-size: 18px !important; }
+.site-inner .portfolio-page .skills-grid p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.site-inner .portfolio-page .closing-panel { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 32px 0 0 48px; padding: 28px; border-top: 3px solid var(--accent); background: var(--surface-2); }
+.site-inner .portfolio-page .closing-panel p { margin: 0; color: var(--muted); font-size: 18px; line-height: 1.8; }
+.site-inner .portfolio-page .closing-panel strong { color: var(--text); font-size: 24px; }
+.site-inner .portfolio-page .closing-panel a { color: var(--accent); font-size: 11px; letter-spacing: .08em; }
+@media (max-width: 960px) {
+  .site-inner .portfolio-page .portfolio-hero { grid-template-columns: 1fr; gap: 32px; }
+  .site-inner .portfolio-page .hero-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .site-inner .portfolio-page .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .site-inner .portfolio-page .about-panel,
+  .site-inner .portfolio-page .timeline,
+  .site-inner .portfolio-page .project-list,
+  .site-inner .portfolio-page .work-grid,
+  .site-inner .portfolio-page .skills-grid,
+  .site-inner .portfolio-page .closing-panel { margin-left: 0; }
+}
+@media (max-width: 640px) {
+  .site-inner .portfolio-page .portfolio-hero { padding-top: 8px; padding-bottom: 32px; margin-bottom: 36px; }
+  .site-inner .portfolio-page .portfolio-hero h1 { font-size: 30px !important; }
+  .site-inner .portfolio-page .hero-description { font-size: 15px; }
+  .site-inner .portfolio-page .hero-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding: 20px; }
+  .site-inner .portfolio-page .portfolio-section { margin-bottom: 40px; }
+  .site-inner .portfolio-page .section-head { grid-template-columns: 24px minmax(0, 1fr); gap: 8px; }
+  .site-inner .portfolio-page .section-head h2 { font-size: 23px !important; }
+  .site-inner .portfolio-page .principles,
+  .site-inner .portfolio-page .timeline article,
+  .site-inner .portfolio-page .career-body ul,
+  .site-inner .portfolio-page .project-top,
+  .site-inner .portfolio-page .project-grid,
+  .site-inner .portfolio-page .work-grid,
+  .site-inner .portfolio-page .skills-grid { grid-template-columns: 1fr; gap: 20px; }
+  .site-inner .portfolio-page .project-card h3 { font-size: 21px !important; }
+  .site-inner .portfolio-page .result-box { max-width: 240px; }
+  .site-inner .portfolio-page .closing-panel { display: block; padding: 20px; }
+  .site-inner .portfolio-page .closing-panel strong { font-size: 21px; }
+  .site-inner .portfolio-page .closing-panel a { display: inline-block; margin-top: 20px; }
+}

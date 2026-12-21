@@ -20,12 +20,13 @@ cover:
 
 <h2>제목 태그·H1·메타디스크립션은 어떻게 다를까?</h2>
 
-<table>
-  <thead><tr><th>요소</th><th>역할</th><th>확인할 점</th></tr></thead>
+<table class="article-table table-stack table-action">
+  <caption>제목 태그·H1·메타디스크립션은 어떻게 다를까?</caption>
+  <thead><tr><th scope="col">요소</th><th scope="col">역할</th><th scope="col">확인할 점</th></tr></thead>
   <tbody>
-    <tr><td>제목 태그: &lt;title&gt;</td><td>HTML 문서의 제목을 제공한다.</td><td>페이지마다 고유하며 실제 내용을 설명하는가?</td></tr>
-    <tr><td>본문 제목: H1</td><td>방문자가 페이지 안에서 읽는 대표 제목이다.</td><td>제목 태그와 같은 주제와 범위를 전달하는가?</td></tr>
-    <tr><td>메타디스크립션</td><td>페이지의 내용을 짧게 요약한다.</td><td>독자가 얻을 정보와 본문의 범위를 구체적으로 설명하는가?</td></tr>
+    <tr><th scope="row" data-label="요소">제목 태그: &lt;title&gt;</th><td data-label="역할">HTML 문서의 제목을 제공한다.</td><td data-label="확인할 점">페이지마다 고유하며 실제 내용을 설명하는가?</td></tr>
+    <tr><th scope="row" data-label="요소">본문 제목: H1</th><td data-label="역할">방문자가 페이지 안에서 읽는 대표 제목이다.</td><td data-label="확인할 점">제목 태그와 같은 주제와 범위를 전달하는가?</td></tr>
+    <tr><th scope="row" data-label="요소">메타디스크립션</th><td data-label="역할">페이지의 내용을 짧게 요약한다.</td><td data-label="확인할 점">독자가 얻을 정보와 본문의 범위를 구체적으로 설명하는가?</td></tr>
   </tbody>
 </table>
 
@@ -50,12 +51,13 @@ cover:
 
 <p>독자가 찾는 대상과 이 글이 제공하는 정보를 제목에서 알아볼 수 있어야 합니다. 핵심 주제를 자연스럽게 앞부분에 두고, 비교 기준이나 대상 독자처럼 실제 본문에 있는 차이를 덧붙입니다. 같은 키워드를 반복하거나 확인되지 않은 성과를 약속하는 문구는 피합니다.</p>
 
-<table>
-  <thead><tr><th>개선 전: 가상 예시</th><th>개선 후: 가상 예시</th><th>달라진 점</th></tr></thead>
+<table class="article-table table-stack table-before-after">
+  <caption>제목에는 질문과 답의 범위를 담는다</caption>
+  <thead><tr><th scope="col">개선 전: 가상 예시</th><th scope="col">개선 후: 가상 예시</th><th scope="col">달라진 점</th></tr></thead>
   <tbody>
-    <tr><td>SEO 완벽 정리</td><td>SEO 기본 체크리스트: 콘텐츠·메타·색인 점검 항목</td><td>독자가 확인할 구체적인 범위를 보여준다.</td></tr>
-    <tr><td>러닝화 추천 러닝화 선택 러닝화 가이드</td><td>초보자 러닝화 고르는 법: 사이즈·쿠셔닝 확인 기준</td><td>반복을 줄이고 대상과 선택 기준을 설명한다.</td></tr>
-    <tr><td>검색 유입 10배 늘리는 비법</td><td>검색 유입이 줄었을 때 확인할 Search Console 지표</td><td>입증되지 않은 약속을 실제 제공하는 내용으로 바꾼다.</td></tr>
+    <tr><th scope="row" data-label="개선 전: 가상 예시">SEO 완벽 정리</th><td data-label="개선 후: 가상 예시" class="comparison-after">SEO 기본 체크리스트: <strong>콘텐츠·메타·색인 점검 항목</strong></td><td data-label="달라진 점">독자가 확인할 구체적인 범위를 보여준다.</td></tr>
+    <tr><th scope="row" data-label="개선 전: 가상 예시">러닝화 추천 러닝화 선택 러닝화 가이드</th><td data-label="개선 후: 가상 예시" class="comparison-after"><strong>초보자</strong> 러닝화 고르는 법: <strong>사이즈·쿠셔닝 확인 기준</strong></td><td data-label="달라진 점">반복을 줄이고 대상과 선택 기준을 설명한다.</td></tr>
+    <tr><th scope="row" data-label="개선 전: 가상 예시">검색 유입 10배 늘리는 비법</th><td data-label="개선 후: 가상 예시" class="comparison-after">검색 유입이 줄었을 때 <strong>확인할 Search Console 지표</strong></td><td data-label="달라진 점">입증되지 않은 약속을 실제 제공하는 내용으로 바꾼다.</td></tr>
   </tbody>
 </table>
 

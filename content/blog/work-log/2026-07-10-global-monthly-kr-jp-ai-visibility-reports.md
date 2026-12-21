@@ -74,34 +74,35 @@ period: "2026.07.06-07.10"
   </dl>
 </div>
 
-<table class="work-log-wide work-log-insight-table">
+<table class="article-table table-stack table-worklog table-action">
+  <caption>업무별 진행 내용과 후속 판단</caption>
   <thead>
     <tr>
-      <th>리포트 영역</th>
-      <th>확인한 내용</th>
-      <th>운영 판단</th>
+      <th scope="col">리포트 영역</th>
+      <th scope="col">확인한 내용</th>
+      <th scope="col">운영 판단</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>글로벌 먼슬리</td>
-      <td>성형외과 글로벌 성과와 주요 변동 구간 정리</td>
-      <td>월간 보고 기준으로 후속 확인 지표를 분리</td>
+      <th scope="row" data-label="리포트 영역">글로벌 먼슬리</th>
+      <td data-label="확인한 내용">성형외과 글로벌 성과와 주요 변동 구간 정리</td>
+      <td data-label="운영 판단">월간 보고 기준으로 후속 확인 지표를 분리</td>
     </tr>
     <tr>
-      <td>한국 이커머스</td>
-      <td>상반기와 월간 성과를 함께 정리</td>
-      <td>기간별 성과 흐름과 운영 포인트를 구분</td>
+      <th scope="row" data-label="리포트 영역">한국 이커머스</th>
+      <td data-label="확인한 내용">상반기와 월간 성과를 함께 정리</td>
+      <td data-label="운영 판단">기간별 성과 흐름과 운영 포인트를 구분</td>
     </tr>
     <tr>
-      <td>AI 가시성</td>
-      <td>한국·일본 시장에서 LLM 응답 차이 확인</td>
-      <td>지역·언어 조건을 리포트 해석 기준에 포함</td>
+      <th scope="row" data-label="리포트 영역">AI 가시성</th>
+      <td data-label="확인한 내용">한국·일본 시장에서 LLM 응답 차이 확인</td>
+      <td data-label="운영 판단">지역·언어 조건을 리포트 해석 기준에 포함</td>
     </tr>
     <tr>
-      <td>데이터 신뢰도</td>
-      <td>동일 질문에서도 응답 다양성 존재</td>
-      <td>모수 확장을 통해 오차값을 줄이는 방향으로 운영</td>
+      <th scope="row" data-label="리포트 영역">데이터 신뢰도</th>
+      <td data-label="확인한 내용">동일 질문에서도 응답 다양성 존재</td>
+      <td data-label="운영 판단">모수 확장을 통해 오차값을 줄이는 방향으로 운영</td>
     </tr>
   </tbody>
 </table>

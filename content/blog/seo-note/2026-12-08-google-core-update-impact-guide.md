@@ -24,13 +24,14 @@ cover:
 
 <p>2026년에는 3월·5월·11월 코어 업데이트가 완료됐습니다. 12월 업데이트는 사전 발표됐으며, 확인 시점의 공식 상세 공지에는 실제 배포 시작일과 완료일이 안내되지 않았습니다.</p>
 
-<table>
-  <thead><tr><th>업데이트</th><th>공식 일정</th><th>상태</th></tr></thead>
+<table class="article-table table-stack">
+  <caption>2026년 구글 코어 업데이트는 언제 진행됐을까?</caption>
+  <thead><tr><th scope="col">업데이트</th><th scope="col">공식 일정</th><th scope="col">상태</th></tr></thead>
   <tbody>
-    <tr><td>3월 코어 업데이트</td><td>3월 27일~4월 8일</td><td>배포 완료</td></tr>
-    <tr><td>5월 코어 업데이트</td><td>5월 21일~6월 2일</td><td>배포 완료</td></tr>
-    <tr><td>11월 코어 업데이트</td><td>11월 10일~24일</td><td>배포 완료</td></tr>
-    <tr><td>12월 코어 업데이트</td><td>11월 24일 사전 발표, 12월 배포 예정</td><td>배포 시작 공지 확인 필요</td></tr>
+    <tr><th scope="row" data-label="업데이트">3월 코어 업데이트</th><td data-label="공식 일정">3월 27일~4월 8일</td><td data-label="상태">배포 완료</td></tr>
+    <tr><th scope="row" data-label="업데이트">5월 코어 업데이트</th><td data-label="공식 일정">5월 21일~6월 2일</td><td data-label="상태">배포 완료</td></tr>
+    <tr><th scope="row" data-label="업데이트">11월 코어 업데이트</th><td data-label="공식 일정">11월 10일~24일</td><td data-label="상태">배포 완료</td></tr>
+    <tr><th scope="row" data-label="업데이트">12월 코어 업데이트</th><td data-label="공식 일정">11월 24일 사전 발표, 12월 배포 예정</td><td data-label="상태">배포 시작 공지 확인 필요</td></tr>
   </tbody>
 </table>
 
@@ -54,13 +55,14 @@ cover:
 
 <p>Search Console에서 클릭 감소량이 큰 페이지를 찾은 뒤 해당 페이지의 검색어별 노출수·CTR·평균 순위를 함께 확인합니다. 국가와 기기, 브랜드 검색 여부도 구분합니다.</p>
 
-<table>
-  <thead><tr><th>관찰한 변화</th><th>함께 확인할 내용</th></tr></thead>
+<table class="article-table table-stack table-definition">
+  <caption>클릭·노출·순위를 함께 살펴본다</caption>
+  <thead><tr><th scope="col">관찰한 변화</th><th scope="col">함께 확인할 내용</th></tr></thead>
   <tbody>
-    <tr><td>노출과 클릭이 함께 감소</td><td>검색 수요, 검색어별 순위, 색인·접근 상태</td></tr>
-    <tr><td>같은 검색어·국가·기기에서 순위와 노출은 비슷하지만 CTR 감소</td><td>제목·설명문, 경쟁 결과와 검색 기능의 변화</td></tr>
-    <tr><td>특정 주제의 여러 페이지에서 순위 하락</td><td>콘텐츠의 답변 범위, 경쟁 페이지, 관련 페이지 구조</td></tr>
-    <tr><td>클릭은 유지되지만 문의·구매 감소</td><td>유입 의도, 상품·서비스 조건, 전환 동선과 측정 상태</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">노출과 클릭이 함께 감소</th><td data-label="함께 확인할 내용">검색 수요, 검색어별 순위, 색인·접근 상태</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">같은 검색어·국가·기기에서 순위와 노출은 비슷하지만 CTR 감소</th><td data-label="함께 확인할 내용">제목·설명문, 경쟁 결과와 검색 기능의 변화</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">특정 주제의 여러 페이지에서 순위 하락</th><td data-label="함께 확인할 내용">콘텐츠의 답변 범위, 경쟁 페이지, 관련 페이지 구조</td></tr>
+    <tr><th scope="row" data-label="관찰한 변화">클릭은 유지되지만 문의·구매 감소</th><td data-label="함께 확인할 내용">유입 의도, 상품·서비스 조건, 전환 동선과 측정 상태</td></tr>
   </tbody>
 </table>
 
@@ -94,13 +96,14 @@ cover:
 
 <p>뷰티 콘텐츠에는 다음과 같이 적용해볼 수 있습니다. 아래는 개선 방향을 설명하기 위한 예시이며 실제 클라이언트의 수정 내역이나 성과 결과는 아닙니다.</p>
 
-<table>
-  <thead><tr><th>점검 대상</th><th>개선 방향 예시</th></tr></thead>
+<table class="article-table table-stack table-definition">
+  <caption>콘텐츠는 독자가 판단하는 데 필요한 정보부터 보완한다</caption>
+  <thead><tr><th scope="col">점검 대상</th><th scope="col">개선 방향 예시</th></tr></thead>
   <tbody>
-    <tr><td>제품 특징만 나열한 글</td><td>사용 목적과 선택 조건, 사용 방법을 구체적으로 설명한다.</td></tr>
-    <tr><td>여러 출처를 요약한 글</td><td>직접 확인한 정보와 비교 기준을 추가한다.</td></tr>
-    <tr><td>효과를 강조하지만 근거가 부족한 글</td><td>근거의 출처와 적용 조건, 한계를 함께 제시한다.</td></tr>
-    <tr><td>제목이 약속한 답을 찾기 어려운 글</td><td>핵심 답변을 앞에 두고 설명 순서를 정리한다.</td></tr>
+    <tr><th scope="row" data-label="점검 대상">제품 특징만 나열한 글</th><td data-label="개선 방향 예시">사용 목적과 선택 조건, 사용 방법을 구체적으로 설명한다.</td></tr>
+    <tr><th scope="row" data-label="점검 대상">여러 출처를 요약한 글</th><td data-label="개선 방향 예시">직접 확인한 정보와 비교 기준을 추가한다.</td></tr>
+    <tr><th scope="row" data-label="점검 대상">효과를 강조하지만 근거가 부족한 글</th><td data-label="개선 방향 예시">근거의 출처와 적용 조건, 한계를 함께 제시한다.</td></tr>
+    <tr><th scope="row" data-label="점검 대상">제목이 약속한 답을 찾기 어려운 글</th><td data-label="개선 방향 예시">핵심 답변을 앞에 두고 설명 순서를 정리한다.</td></tr>
   </tbody>
 </table>
 
@@ -112,15 +115,16 @@ cover:
 
 <p>성과가 떨어졌다는 이유로 여러 페이지를 한꺼번에 바꾸면 이후 변화의 원인을 해석하기 어려워집니다. 먼저 감소 규모와 사업 관련성을 고려해 검토할 페이지를 정하고, 수정 이유와 내용을 남깁니다.</p>
 
-<table>
-  <thead><tr><th>기록 항목</th><th>남길 내용</th></tr></thead>
+<table class="article-table table-stack table-definition">
+  <caption>수정 내용과 평가 조건을 함께 기록한다</caption>
+  <thead><tr><th scope="col">기록 항목</th><th scope="col">남길 내용</th></tr></thead>
   <tbody>
-    <tr><td>대상</td><td>URL과 주요 검색어</td></tr>
-    <tr><td>변화</td><td>클릭·노출·CTR·평균 순위의 변화</td></tr>
-    <tr><td>가설</td><td>어떤 부분이 부족하며 왜 수정하는가</td></tr>
-    <tr><td>작업</td><td>수정일과 실제 변경 내용</td></tr>
-    <tr><td>평가 조건</td><td>비교 기간, 국가·기기, 검색어 유형</td></tr>
-    <tr><td>후속 확인</td><td>검색 성과와 문의·구매 등 사업 성과</td></tr>
+    <tr><th scope="row" data-label="기록 항목">대상</th><td data-label="남길 내용">URL과 주요 검색어</td></tr>
+    <tr><th scope="row" data-label="기록 항목">변화</th><td data-label="남길 내용">클릭·노출·CTR·평균 순위의 변화</td></tr>
+    <tr><th scope="row" data-label="기록 항목">가설</th><td data-label="남길 내용">어떤 부분이 부족하며 왜 수정하는가</td></tr>
+    <tr><th scope="row" data-label="기록 항목">작업</th><td data-label="남길 내용">수정일과 실제 변경 내용</td></tr>
+    <tr><th scope="row" data-label="기록 항목">평가 조건</th><td data-label="남길 내용">비교 기간, 국가·기기, 검색어 유형</td></tr>
+    <tr><th scope="row" data-label="기록 항목">후속 확인</th><td data-label="남길 내용">검색 성과와 문의·구매 등 사업 성과</td></tr>
   </tbody>
 </table>
 

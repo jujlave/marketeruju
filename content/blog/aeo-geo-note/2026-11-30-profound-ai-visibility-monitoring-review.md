@@ -26,13 +26,14 @@ cover:
 
 <p>프로젝트에서는 글로벌에서 지정한 프롬프트를 기준으로 한국과 일본의 지역 조건을 적용해 데이터를 확인했습니다. 월간 보고서에서는 전체 점수와 함께 카테고리·세부 토픽·플랫폼별 차이를 살피고, 인용된 공식 사이트 URL을 페이지 유형과 작업 이력에 대조했습니다.</p>
 
-<table>
-  <thead><tr><th>점검 항목</th><th>확인한 내용</th><th>실무에서 던진 질문</th></tr></thead>
+<table class="article-table table-stack">
+  <caption>프로파운드로 무엇을 모니터링했을까?</caption>
+  <thead><tr><th scope="col">점검 항목</th><th scope="col">확인한 내용</th><th scope="col">실무에서 던진 질문</th></tr></thead>
   <tbody>
-    <tr><td>Visibility: 가시성</td><td>설정한 질문과 조건에서의 브랜드 노출</td><td>어떤 카테고리와 플랫폼에서 브랜드가 자주 등장하는가?</td></tr>
-    <tr><td>Citations: 출처 인용</td><td>답변에 출처로 표시된 도메인과 URL</td><td>공식 사이트와 외부 매체 중 어떤 콘텐츠가 근거가 되는가?</td></tr>
-    <tr><td>페이지 유형</td><td>상품 목록, 상품 상세, 블로그 등 인용 URL의 구성</td><td>사용자의 질문에 어떤 페이지가 연결되는가?</td></tr>
-    <tr><td>월간 변화</td><td>동일 조건의 지표와 답변 내용 변화</td><td>변화가 지속되는가? 수집 범위나 조건도 달라졌는가?</td></tr>
+    <tr><th scope="row" data-label="점검 항목">Visibility: 가시성</th><td data-label="확인한 내용">설정한 질문과 조건에서의 브랜드 노출</td><td data-label="실무에서 던진 질문">어떤 카테고리와 플랫폼에서 브랜드가 자주 등장하는가?</td></tr>
+    <tr><th scope="row" data-label="점검 항목">Citations: 출처 인용</th><td data-label="확인한 내용">답변에 출처로 표시된 도메인과 URL</td><td data-label="실무에서 던진 질문">공식 사이트와 외부 매체 중 어떤 콘텐츠가 근거가 되는가?</td></tr>
+    <tr><th scope="row" data-label="점검 항목">페이지 유형</th><td data-label="확인한 내용">상품 목록, 상품 상세, 블로그 등 인용 URL의 구성</td><td data-label="실무에서 던진 질문">사용자의 질문에 어떤 페이지가 연결되는가?</td></tr>
+    <tr><th scope="row" data-label="점검 항목">월간 변화</th><td data-label="확인한 내용">동일 조건의 지표와 답변 내용 변화</td><td data-label="실무에서 던진 질문">변화가 지속되는가? 수집 범위나 조건도 달라졌는가?</td></tr>
   </tbody>
 </table>
 
@@ -50,11 +51,12 @@ cover:
 
 <p>2026년 10월 프로젝트 자료에서 확인한 한국의 전체 플랫폼 Visibility Score는 55.85%였습니다. 일본 10월 원본 데이터의 영문 브랜드 항목은 37.87%였습니다. 아래 수치는 해당 프로젝트에서 설정한 질문과 조건에 따른 값입니다.</p>
 
-<table>
-  <thead><tr><th>시장</th><th>2026년 10월 확인 값</th><th>집계 조건</th></tr></thead>
+<table class="article-table table-stack">
+  <caption>2026년 10월 한국·일본 데이터는 어떻게 읽었을까?</caption>
+  <thead><tr><th scope="col">시장</th><th scope="col">2026년 10월 확인 값</th><th scope="col">집계 조건</th></tr></thead>
   <tbody>
-    <tr><td>한국</td><td>Visibility Score 55.85%</td><td>10월 1~31일, 한국 지역 조건, 월간 리포트의 전체 6개 플랫폼 집계</td></tr>
-    <tr><td>일본</td><td>영문 브랜드 항목 Visibility Score 37.87%</td><td>일본 10월 원본 데이터의 해당 항목. 일본어 표기 브랜드는 별도 행으로 집계</td></tr>
+    <tr><th scope="row" data-label="시장">한국</th><td data-label="2026년 10월 확인 값">Visibility Score 55.85%</td><td data-label="집계 조건">10월 1~31일, 한국 지역 조건, 월간 리포트의 전체 6개 플랫폼 집계</td></tr>
+    <tr><th scope="row" data-label="시장">일본</th><td data-label="2026년 10월 확인 값">영문 브랜드 항목 Visibility Score 37.87%</td><td data-label="집계 조건">일본 10월 원본 데이터의 해당 항목. 일본어 표기 브랜드는 별도 행으로 집계</td></tr>
   </tbody>
 </table>
 
@@ -66,16 +68,18 @@ cover:
 
 {{< note-chart id="profound-visibility" >}}
 
-<table>
-  <thead><tr><th>한국 10월 지표</th><th>확인 값</th><th>직전 비교 기간 대비 변화</th></tr></thead>
+<table class="article-table table-stack table-metrics">
+  <caption>한국 가시성 지표: 직전 비교 기간과 2026년 10월</caption>
+  <thead><tr><th scope="col">한국 10월 지표</th><th scope="col">직전 비교 기간</th><th scope="col">2026년 10월</th><th scope="col">변화</th></tr></thead>
   <tbody>
-    <tr><td>전체 6개 플랫폼 Visibility Score</td><td>55.85%</td><td>−0.72%p</td></tr>
-    <tr><td>ChatGPT Visibility Score</td><td>59.63%</td><td>+1.78%p</td></tr>
-    <tr><td>전체 플랫폼의 골프 카테고리</td><td>56.56%</td><td>+4.66%p</td></tr>
-    <tr><td>전체 플랫폼의 러닝 카테고리</td><td>38.20%</td><td>−1.34%p</td></tr>
-    <tr><td>ChatGPT의 트레이닝화 토픽</td><td>41.63%</td><td>−11.19%p</td></tr>
+    <tr><th scope="row" data-label="한국 10월 지표">전체 6개 플랫폼 Visibility Score</th><td class="is-numeric" data-label="직전 비교 기간">56.57%</td><td class="is-numeric" data-label="2026년 10월">55.85%</td><td class="is-numeric" data-label="변화">−0.72%p</td></tr>
+    <tr><th scope="row" data-label="한국 10월 지표">ChatGPT Visibility Score</th><td class="is-numeric" data-label="직전 비교 기간">57.85%</td><td class="is-numeric" data-label="2026년 10월">59.63%</td><td class="is-numeric" data-label="변화">+1.78%p</td></tr>
+    <tr><th scope="row" data-label="한국 10월 지표">전체 플랫폼의 골프 카테고리</th><td class="is-numeric" data-label="직전 비교 기간">—</td><td class="is-numeric" data-label="2026년 10월">56.56%</td><td class="is-numeric" data-label="변화">+4.66%p</td></tr>
+    <tr><th scope="row" data-label="한국 10월 지표">전체 플랫폼의 러닝 카테고리</th><td class="is-numeric" data-label="직전 비교 기간">—</td><td class="is-numeric" data-label="2026년 10월">38.20%</td><td class="is-numeric" data-label="변화">−1.34%p</td></tr>
+    <tr><th scope="row" data-label="한국 10월 지표">ChatGPT의 트레이닝화 토픽</th><td class="is-numeric" data-label="직전 비교 기간">—</td><td class="is-numeric" data-label="2026년 10월">41.63%</td><td class="is-numeric" data-label="변화">−11.19%p</td></tr>
   </tbody>
 </table>
+<p class="article-data-note">—는 본문에 직전 값이 제시되지 않은 항목입니다. 변화는 퍼센트포인트(%p) 기준입니다.</p>
 
 <p>전체 가시성은 낮아졌지만 ChatGPT에서는 높아졌습니다. 같은 달에도 골프는 상승하고 러닝은 하락했으며, ChatGPT의 트레이닝화 토픽은 하락 폭이 컸습니다. <strong>전체 평균만 보면 어떤 질문과 콘텐츠를 먼저 살펴봐야 할지 놓칠 수 있습니다.</strong> 제가 보고서에서 플랫폼과 세부 토픽을 나누는 이유입니다. %p는 두 비율의 차이인 퍼센트포인트입니다.</p>
 
@@ -85,13 +89,14 @@ cover:
 
 {{< note-chart id="profound-citations" >}}
 
-<table>
-  <thead><tr><th>한국 공식 도메인 관련 항목</th><th>직전 비교 기간</th><th>2026년 10월</th></tr></thead>
+<table class="article-table table-stack table-metrics">
+  <caption>한국 공식 도메인 인용 지표의 기간별 비교</caption>
+  <thead><tr><th scope="col">한국 공식 도메인 관련 항목</th><th scope="col">직전 비교 기간</th><th scope="col">2026년 10월</th><th scope="col">변화</th></tr></thead>
   <tbody>
-    <tr><td>Citation Share: 인용 점유율</td><td>2.51%</td><td>2.12%: −0.39%p</td></tr>
-    <tr><td>인용 횟수</td><td>3,813회</td><td>1,893회: −50.4%</td></tr>
-    <tr><td>인용된 URL 수</td><td>668개</td><td>580개</td></tr>
-    <tr><td>전체 수집 답변 수</td><td>30,535개</td><td>26,021개</td></tr>
+    <tr><th scope="row" data-label="한국 공식 도메인 관련 항목">Citation Share: 인용 점유율</th><td class="is-numeric" data-label="직전 비교 기간">2.51%</td><td class="is-numeric" data-label="2026년 10월">2.12%</td><td class="is-numeric" data-label="변화">−0.39%p</td></tr>
+    <tr><th scope="row" data-label="한국 공식 도메인 관련 항목">인용 횟수</th><td class="is-numeric" data-label="직전 비교 기간">3,813회</td><td class="is-numeric" data-label="2026년 10월">1,893회</td><td class="is-numeric" data-label="변화">−50.4%</td></tr>
+    <tr><th scope="row" data-label="한국 공식 도메인 관련 항목">인용된 URL 수</th><td class="is-numeric" data-label="직전 비교 기간">668개</td><td class="is-numeric" data-label="2026년 10월">580개</td><td class="is-numeric" data-label="변화">—</td></tr>
+    <tr><th scope="row" data-label="한국 공식 도메인 관련 항목">전체 수집 답변 수</th><td class="is-numeric" data-label="직전 비교 기간">30,535개</td><td class="is-numeric" data-label="2026년 10월">26,021개</td><td class="is-numeric" data-label="변화">—</td></tr>
   </tbody>
 </table>
 

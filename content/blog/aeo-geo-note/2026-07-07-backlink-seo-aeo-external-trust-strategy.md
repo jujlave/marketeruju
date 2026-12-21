@@ -84,37 +84,38 @@ cover:
 
 <p>백링크 작업을 검토할 때는 단순히 링크가 포함되어 있는지보다, 링크가 포함된 콘텐츠의 품질과 맥락을 함께 확인해야 합니다.</p>
 
-<table>
+<table class="article-table table-stack table-definition table-checklist">
+  <caption>SEO 백링크 체크리스트</caption>
   <thead>
     <tr>
-      <th>체크 항목</th>
-      <th>확인 기준</th>
+      <th scope="col">체크 항목</th>
+      <th scope="col">확인 기준</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>도메인 관련성</td>
-      <td>링크가 포함된 사이트나 콘텐츠가 브랜드, 제품, 서비스 주제와 관련되어 있는지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">도메인 관련성</th>
+      <td data-label="확인 기준">링크가 포함된 사이트나 콘텐츠가 브랜드, 제품, 서비스 주제와 관련되어 있는지 확인합니다.</td>
     </tr>
     <tr>
-      <td>콘텐츠 품질</td>
-      <td>사용자에게 실제로 도움이 되는 정보성 콘텐츠인지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">콘텐츠 품질</th>
+      <td data-label="확인 기준">사용자에게 실제로 도움이 되는 정보성 콘텐츠인지 확인합니다.</td>
     </tr>
     <tr>
-      <td>링크 위치</td>
-      <td>본문 흐름 안에서 자연스럽게 연결되는지, 단순 삽입형 링크는 아닌지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">링크 위치</th>
+      <td data-label="확인 기준">본문 흐름 안에서 자연스럽게 연결되는지, 단순 삽입형 링크는 아닌지 확인합니다.</td>
     </tr>
     <tr>
-      <td>앵커 텍스트</td>
-      <td>연결 페이지의 주제를 설명할 수 있는 자연스러운 문구가 사용되었는지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">앵커 텍스트</th>
+      <td data-label="확인 기준">연결 페이지의 주제를 설명할 수 있는 자연스러운 문구가 사용되었는지 확인합니다.</td>
     </tr>
     <tr>
-      <td>공식 URL 연결</td>
-      <td>브랜드 언급과 함께 관련 공식 페이지로 연결되어 있는지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">공식 URL 연결</th>
+      <td data-label="확인 기준">브랜드 언급과 함께 관련 공식 페이지로 연결되어 있는지 확인합니다.</td>
     </tr>
     <tr>
-      <td>링크 품질</td>
-      <td>스팸성 사이트, 무관한 디렉토리, 반복적인 키워드 링크는 아닌지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">링크 품질</th>
+      <td data-label="확인 기준">스팸성 사이트, 무관한 디렉토리, 반복적인 키워드 링크는 아닌지 확인합니다.</td>
     </tr>
   </tbody>
 </table>
@@ -143,37 +144,38 @@ cover:
 
 <p>백링크 작업을 AEO 관점까지 확장하려면, 외부 콘텐츠가 AI 답변의 참고 근거로 활용될 수 있는 구조인지 함께 검토해야 합니다.</p>
 
-<table>
+<table class="article-table table-stack table-definition table-checklist">
+  <caption>AEO 연결 체크리스트</caption>
   <thead>
     <tr>
-      <th>체크 항목</th>
-      <th>AEO 관점의 확인 기준</th>
+      <th scope="col">체크 항목</th>
+      <th scope="col">AEO 관점의 확인 기준</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>브랜드 표기 일관성</td>
-      <td>브랜드명, 제품명, 서비스명이 공식 표기와 동일하게 사용되고 있는지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">브랜드 표기 일관성</th>
+      <td data-label="AEO 관점의 확인 기준">브랜드명, 제품명, 서비스명이 공식 표기와 동일하게 사용되고 있는지 확인합니다.</td>
     </tr>
     <tr>
-      <td>답변형 콘텐츠 구조</td>
-      <td>FAQ, 비교, 사용법, 추천 기준 등 사용자의 질문에 답할 수 있는 형식인지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">답변형 콘텐츠 구조</th>
+      <td data-label="AEO 관점의 확인 기준">FAQ, 비교, 사용법, 추천 기준 등 사용자의 질문에 답할 수 있는 형식인지 확인합니다.</td>
     </tr>
     <tr>
-      <td>공식 출처 연결</td>
-      <td>외부 콘텐츠에서 공식 URL 또는 관련 공식 페이지로 연결되어 있는지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">공식 출처 연결</th>
+      <td data-label="AEO 관점의 확인 기준">외부 콘텐츠에서 공식 URL 또는 관련 공식 페이지로 연결되어 있는지 확인합니다.</td>
     </tr>
     <tr>
-      <td>정보 일관성</td>
-      <td>외부 콘텐츠의 설명과 공식 사이트의 정보가 서로 다르지 않은지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">정보 일관성</th>
+      <td data-label="AEO 관점의 확인 기준">외부 콘텐츠의 설명과 공식 사이트의 정보가 서로 다르지 않은지 확인합니다.</td>
     </tr>
     <tr>
-      <td>인용 가능성</td>
-      <td>AI가 요약하거나 인용하기 쉬운 명확한 문장과 구조로 작성되어 있는지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">인용 가능성</th>
+      <td data-label="AEO 관점의 확인 기준">AI가 요약하거나 인용하기 쉬운 명확한 문장과 구조로 작성되어 있는지 확인합니다.</td>
     </tr>
     <tr>
-      <td>로컬 플랫폼 반영</td>
-      <td>네이버, 티스토리, 유튜브 등 한국 시장에서 영향력 있는 채널에 브랜드 정보가 노출되고 있는지 확인합니다.</td>
+      <th scope="row" data-label="체크 항목">로컬 플랫폼 반영</th>
+      <td data-label="AEO 관점의 확인 기준">네이버, 티스토리, 유튜브 등 한국 시장에서 영향력 있는 채널에 브랜드 정보가 노출되고 있는지 확인합니다.</td>
     </tr>
   </tbody>
 </table>

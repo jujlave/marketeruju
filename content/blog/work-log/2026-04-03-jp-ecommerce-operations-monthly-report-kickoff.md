@@ -56,29 +56,30 @@ period: "2026.03.30-04.03"
   </dl>
 </div>
 
-<table class="work-log-wide work-log-insight-table">
+<table class="article-table table-stack table-worklog table-action">
+  <caption>업무별 진행 내용과 후속 판단</caption>
   <thead>
     <tr>
-      <th>업무 영역</th>
-      <th>확인한 내용</th>
-      <th>운영 판단</th>
+      <th scope="col">업무 영역</th>
+      <th scope="col">확인한 내용</th>
+      <th scope="col">운영 판단</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>온보딩</td>
-      <td>데이터 확인과 요청 흐름 숙지가 우선 필요</td>
-      <td>실무 기준을 먼저 공유</td>
+      <th scope="row" data-label="업무 영역">온보딩</th>
+      <td data-label="확인한 내용">데이터 확인과 요청 흐름 숙지가 우선 필요</td>
+      <td data-label="운영 판단">실무 기준을 먼저 공유</td>
     </tr>
     <tr>
-      <td>데이터 검수</td>
-      <td>주간 트래픽 집계값 이상 구간 확인</td>
-      <td>수정 반영 후 보고 기준 정리</td>
+      <th scope="row" data-label="업무 영역">데이터 검수</th>
+      <td data-label="확인한 내용">주간 트래픽 집계값 이상 구간 확인</td>
+      <td data-label="운영 판단">수정 반영 후 보고 기준 정리</td>
     </tr>
     <tr>
-      <td>캠페인 SEO</td>
-      <td>중복 타이틀과 캐노니컬 관리 필요</td>
-      <td>운영 기간과 종료 후 조치를 분리</td>
+      <th scope="row" data-label="업무 영역">캠페인 SEO</th>
+      <td data-label="확인한 내용">중복 타이틀과 캐노니컬 관리 필요</td>
+      <td data-label="운영 판단">운영 기간과 종료 후 조치를 분리</td>
     </tr>
   </tbody>
 </table>

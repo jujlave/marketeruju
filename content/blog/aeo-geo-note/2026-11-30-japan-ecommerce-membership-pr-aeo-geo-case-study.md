@@ -20,14 +20,22 @@ cover:
 
 <h2>테스트 오버뷰</h2>
 
-<table>
-  <thead><tr><th>항목</th><th>내용</th></tr></thead>
-  <tbody>
-    <tr><td>테스트 기간</td><td>2026년 10월 3일~31일 모니터링, 10월 14일 PR 발행. 주간 비교는 발행 전 10월 7~13일, 첫 주 10월 15~21일, 둘째 주 10월 22~28일이며, 10월 29~31일은 보조 관찰입니다.</td></tr>
-    <tr><td>모니터링 목적</td><td>멤버십 PR 발행 후 AI가 최신 행사 정보를 정확하게 안내하는지, PR·관련 기사를 출처로 활용하는지, 비브랜드 질문에서도 브랜드 언급이 늘고 유지되는지 확인했습니다.</td></tr>
-    <tr><td>모니터링 방법</td><td>일본·일본어 조건에서 ChatGPT·Gemini·Claude·Perplexity에 43개 질문(브랜드 21개·비브랜드 22개)을 매일 반복해 답변을 기록했습니다. 정상 수집한 답변을 기준으로 행사 기간 정답률·기사 인용률·브랜드 언급률을 비교했습니다.</td></tr>
-  </tbody>
-</table>
+<section class="study-overview" aria-label="일본 멤버십 PR 테스트 개요">
+  <h3>모니터링 일정</h3>
+  <p class="study-period">2026년 10월 3일~31일 모니터링</p>
+  <ol class="study-timeline" aria-label="PR 발행 전후 비교 일정">
+    <li><strong>발행 전</strong><span>10월 7~13일</span><small>7일 비교</small></li>
+    <li class="is-event"><strong>PR 발행</strong><span>10월 14일</span><small>주간 비교에서 제외</small></li>
+    <li><strong>첫 주</strong><span>10월 15~21일</span><small>7일 비교</small></li>
+    <li><strong>둘째 주</strong><span>10월 22~28일</span><small>7일 비교</small></li>
+    <li><strong>보조 관찰</strong><span>10월 29~31일</span><small>주간 비교와 구분</small></li>
+  </ol>
+  <dl class="study-facts">
+    <div><dt>모니터링 목적</dt><dd>멤버십 PR 발행 후 AI가 최신 행사 정보를 정확하게 안내하는지, PR·관련 기사를 출처로 활용하는지, 비브랜드 질문에서도 브랜드 언급이 늘고 유지되는지 확인했습니다.</dd></div>
+    <div><dt>모니터링 방법</dt><dd>일본·일본어 조건에서 ChatGPT·Gemini·Claude·Perplexity에 43개 질문(브랜드 21개·비브랜드 22개)을 매일 반복해 답변을 기록했습니다. 정상 수집한 답변을 기준으로 행사 기간 정답률·기사 인용률·브랜드 언급률을 비교했습니다.</dd></div>
+  </dl>
+  <details class="study-method"><summary>기간·집계 기준 자세히 보기</summary><p>2026년 10월 3일~31일 모니터링, 10월 14일 PR 발행. 주간 비교는 발행 전 10월 7~13일, 첫 주 10월 15~21일, 둘째 주 10월 22~28일이며, 10월 29~31일은 보조 관찰입니다.</p></details>
+</section>
 
 <p><strong>결과 3줄</strong></p>
 <ol>
@@ -56,14 +64,15 @@ cover:
 
 {{< note-chart id="pr-citation-rates" >}}
 
-<table>
-  <thead><tr><th>관찰 항목</th><th>결과</th><th>해석</th></tr></thead>
+<table class="article-table table-stack table-action">
+  <caption>PR 발행 후 어떤 결과가 있었을까?</caption>
+  <thead><tr><th scope="col">관찰 항목</th><th scope="col">결과</th><th scope="col">해석</th></tr></thead>
   <tbody>
-    <tr><td>특정 캠페인 설명 질문의 행사 기간 정답률</td><td>발행 전 0/27개 → 첫 주 19/28개(67.9%). 둘째 주도 19/28개</td><td>이번 행사 기간을 정확하게 전달한 답변이 늘었다. 답변 전체의 정확도를 뜻하지는 않는다.</td></tr>
-    <tr><td>PR·관련 기사를 인용한 답변</td><td>17일간 256개: 브랜드 질문 162개, 비브랜드 질문 94개</td><td>추적한 기사들이 실제 답변 근거로 활용되었다. 방문자 수나 클릭수가 아니다.</td></tr>
-    <tr><td>PR 원문 없이 매체 기사만 인용한 답변</td><td>인용 답변 256개 중 136개(약 53%)</td><td>전재·관련 기사도 답변 근거로 활용되었다. 매체별 인용 수를 단순 합산하면 중복이 생길 수 있다.</td></tr>
-    <tr><td>비브랜드 질문의 브랜드 언급률</td><td>발행 전 82.7% → 첫 주 86.2% → 둘째 주 81.8%</td><td>첫 주의 상승이 지속되지는 않았다.</td></tr>
-    <tr><td>비브랜드 질문의 PR 인용률</td><td>첫 주 10.2% → 둘째 주 4.2%</td><td>발행 직후의 인용이 유지되는지 후속 점검이 필요했다.</td></tr>
+    <tr><th scope="row" data-label="관찰 항목">특정 캠페인 설명 질문의 행사 기간 정답률</th><td data-label="결과">발행 전 0/27개 → 첫 주 19/28개(67.9%). 둘째 주도 19/28개</td><td data-label="해석">이번 행사 기간을 정확하게 전달한 답변이 늘었다. 답변 전체의 정확도를 뜻하지는 않는다.</td></tr>
+    <tr><th scope="row" data-label="관찰 항목">PR·관련 기사를 인용한 답변</th><td data-label="결과">17일간 256개: 브랜드 질문 162개, 비브랜드 질문 94개</td><td data-label="해석">추적한 기사들이 실제 답변 근거로 활용되었다. 방문자 수나 클릭수가 아니다.</td></tr>
+    <tr><th scope="row" data-label="관찰 항목">PR 원문 없이 매체 기사만 인용한 답변</th><td data-label="결과">인용 답변 256개 중 136개(약 53%)</td><td data-label="해석">전재·관련 기사도 답변 근거로 활용되었다. 매체별 인용 수를 단순 합산하면 중복이 생길 수 있다.</td></tr>
+    <tr><th scope="row" data-label="관찰 항목">비브랜드 질문의 브랜드 언급률</th><td data-label="결과">발행 전 82.7% → 첫 주 86.2% → 둘째 주 81.8%</td><td data-label="해석">첫 주의 상승이 지속되지는 않았다.</td></tr>
+    <tr><th scope="row" data-label="관찰 항목">비브랜드 질문의 PR 인용률</th><td data-label="결과">첫 주 10.2% → 둘째 주 4.2%</td><td data-label="해석">발행 직후의 인용이 유지되는지 후속 점검이 필요했다.</td></tr>
   </tbody>
 </table>
 

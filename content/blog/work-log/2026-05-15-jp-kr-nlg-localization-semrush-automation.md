@@ -74,29 +74,30 @@ period: "2026.05.11-05.15"
   </dl>
 </div>
 
-<table class="work-log-wide work-log-insight-table">
+<table class="article-table table-stack table-worklog table-action">
+  <caption>업무별 진행 내용과 후속 판단</caption>
   <thead>
     <tr>
-      <th>작업 영역</th>
-      <th>확인한 내용</th>
-      <th>운영 판단</th>
+      <th scope="col">작업 영역</th>
+      <th scope="col">확인한 내용</th>
+      <th scope="col">운영 판단</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>JP NLG</td>
-      <td>현지 검색 의도와 브랜드 톤 반영 필요</td>
-      <td>문장 표현 기준을 JP 전용으로 분리</td>
+      <th scope="row" data-label="작업 영역">JP NLG</th>
+      <td data-label="확인한 내용">현지 검색 의도와 브랜드 톤 반영 필요</td>
+      <td data-label="운영 판단">문장 표현 기준을 JP 전용으로 분리</td>
     </tr>
     <tr>
-      <td>KR NLG</td>
-      <td>타이틀, 디스크립션, 본문 정합성 확인 필요</td>
-      <td>페이지 단위 수정 범위를 먼저 확정</td>
+      <th scope="row" data-label="작업 영역">KR NLG</th>
+      <td data-label="확인한 내용">타이틀, 디스크립션, 본문 정합성 확인 필요</td>
+      <td data-label="운영 판단">페이지 단위 수정 범위를 먼저 확정</td>
     </tr>
     <tr>
-      <td>보고 자동화</td>
-      <td>반복 모니터링 항목을 SEMrush 기반으로 구조화 가능</td>
-      <td>테스트 후 변동 포인트 추출 품질을 점검</td>
+      <th scope="row" data-label="작업 영역">보고 자동화</th>
+      <td data-label="확인한 내용">반복 모니터링 항목을 SEMrush 기반으로 구조화 가능</td>
+      <td data-label="운영 판단">테스트 후 변동 포인트 추출 품질을 점검</td>
     </tr>
   </tbody>
 </table>

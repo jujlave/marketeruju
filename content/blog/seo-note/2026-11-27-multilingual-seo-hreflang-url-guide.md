@@ -24,12 +24,13 @@ cover:
 
 <p>먼저 언어, 대상 시장, 페이지 목적, 운영 URL을 표로 정리합니다. 아래는 구조를 설명하기 위한 가상 예시입니다.</p>
 
-<table>
-  <thead><tr><th>콘텐츠</th><th>대상</th><th>URL 예시</th><th>hreflang 예시</th></tr></thead>
+<table class="article-table table-scroll table-code">
+  <caption>언어와 국가를 먼저 구분한다</caption>
+  <thead><tr><th scope="col">콘텐츠</th><th scope="col">대상</th><th scope="col">URL 예시</th><th scope="col">hreflang 예시</th></tr></thead>
   <tbody>
-    <tr><td>한국어 러닝화 선택 가이드</td><td>한국어 사용자</td><td>https://example.com/ko/running-guide/</td><td>ko</td></tr>
-    <tr><td>영어 러닝화 선택 가이드</td><td>지역을 한정하지 않은 영어 사용자</td><td>https://example.com/en/running-guide/</td><td>en</td></tr>
-    <tr><td>일본어 러닝화 선택 가이드</td><td>일본어 사용자</td><td>https://example.com/ja/running-guide/</td><td>ja</td></tr>
+    <tr><th scope="row" data-label="콘텐츠">한국어 러닝화 선택 가이드</th><td data-label="대상">한국어 사용자</td><td data-label="URL 예시"><code>https://example.com/ko/running-guide/</code></td><td data-label="hreflang 예시"><code>ko</code></td></tr>
+    <tr><th scope="row" data-label="콘텐츠">영어 러닝화 선택 가이드</th><td data-label="대상">지역을 한정하지 않은 영어 사용자</td><td data-label="URL 예시"><code>https://example.com/en/running-guide/</code></td><td data-label="hreflang 예시"><code>en</code></td></tr>
+    <tr><th scope="row" data-label="콘텐츠">일본어 러닝화 선택 가이드</th><td data-label="대상">일본어 사용자</td><td data-label="URL 예시"><code>https://example.com/ja/running-guide/</code></td><td data-label="hreflang 예시"><code>ja</code></td></tr>
   </tbody>
 </table>
 

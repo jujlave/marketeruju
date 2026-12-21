@@ -22,6 +22,7 @@ period: "2026.03.02-03.06"
     <strong>트래픽 하락 원인 분석 요약</strong>
     <span>기밀 수치는 제외하고 1월을 100으로 환산한 비율만 표시</span>
   </figcaption>
+  <div class="work-log-chart-unit">지수 · 1월=100 · 축 범위 0~100</div>
   <div class="chart-bars">
     <div class="chart-bar" style="--bar: 100%">
       <span>1월 기준</span>
@@ -36,6 +37,7 @@ period: "2026.03.02-03.06"
       <strong>79</strong>
     </div>
   </div>
+  <div class="work-log-axis" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
   <p>사이트 업데이트만으로 하락을 단정하지 않고, 국가별 검색 수요와 랜딩 페이지 변동을 함께 비교해 복합 요인으로 정리했다.</p>
 </figure>
 
@@ -96,29 +98,30 @@ period: "2026.03.02-03.06"
   </dl>
 </div>
 
-<table class="work-log-wide work-log-insight-table">
+<table class="article-table table-stack table-worklog table-action">
+  <caption>업무별 진행 내용과 후속 판단</caption>
   <thead>
     <tr>
-      <th>검토 항목</th>
-      <th>확인한 내용</th>
-      <th>운영 판단</th>
+      <th scope="col">검토 항목</th>
+      <th scope="col">확인한 내용</th>
+      <th scope="col">운영 판단</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>검색 수요</td>
-      <td>국가별 성형 관련 검색량이 일부 시장에서 동반 하락</td>
-      <td>트래픽 하락을 사이트 이슈만으로 해석하지 않음</td>
+      <th scope="row" data-label="검토 항목">검색 수요</th>
+      <td data-label="확인한 내용">국가별 성형 관련 검색량이 일부 시장에서 동반 하락</td>
+      <td data-label="운영 판단">트래픽 하락을 사이트 이슈만으로 해석하지 않음</td>
     </tr>
     <tr>
-      <td>랜딩 페이지</td>
-      <td>주요 유입 페이지의 변동 폭을 분리 확인</td>
-      <td>회복 모니터링 기준을 페이지 단위로 설정</td>
+      <th scope="row" data-label="검토 항목">랜딩 페이지</th>
+      <td data-label="확인한 내용">주요 유입 페이지의 변동 폭을 분리 확인</td>
+      <td data-label="운영 판단">회복 모니터링 기준을 페이지 단위로 설정</td>
     </tr>
     <tr>
-      <td>PDP 테스트</td>
-      <td>키워드 리서치와 현재 페이지 구조 간 차이 확인</td>
-      <td>우선 반영 항목과 검토 항목을 분리</td>
+      <th scope="row" data-label="검토 항목">PDP 테스트</th>
+      <td data-label="확인한 내용">키워드 리서치와 현재 페이지 구조 간 차이 확인</td>
+      <td data-label="운영 판단">우선 반영 항목과 검토 항목을 분리</td>
     </tr>
   </tbody>
 </table>

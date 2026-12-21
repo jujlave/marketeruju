@@ -3,6 +3,8 @@ languageCode: "ko-KR"
 defaultContentLanguage: "ko"
 title: "Marketer UJU SEO Log"
 theme: "PaperMod"
+outputs:
+  home: [HTML, RSS, JSON]
 taxonomies:
   category: categories
   tag: tags
