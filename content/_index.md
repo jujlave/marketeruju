@@ -3,7 +3,7 @@ title: "콘텐츠 SEO 마케터 전우주"
 description: "SEO와 콘텐츠, 데이터를 연결해 비즈니스 성과로 이어지는 마케팅을 실행합니다."
 hero:
   kicker: "MARKETER UJU · FIELD NOTES"
-  title: "검색과 콘텐츠를 다루며<br>배운 것들"
+  title: "SEO&amp;GEO 컨설턴트의 실무노트"
   subtitle: "SEO 운영에서 확인한 문제와 해결 과정, AEO·GEO에 대한 생각을 기록합니다. 콘텐츠 마케터 전우주의 실무 노트입니다."
   primaryButton:
     label: "SEO Note"
