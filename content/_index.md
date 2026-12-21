@@ -2,9 +2,9 @@
 title: "콘텐츠 SEO 마케터 전우주"
 description: "SEO와 콘텐츠, 데이터를 연결해 비즈니스 성과로 이어지는 마케팅을 실행합니다."
 hero:
-  kicker: "SEO OPERATOR / MARKETER UJU"
-  title: "SEO Note<br>Research Archive"
-  subtitle: "검색 의도, AEO, GEO, 콘텐츠 구조를 실무 언어로 정리하는 SEO 기록실입니다."
+  kicker: "MARKETER UJU · FIELD NOTES"
+  title: "검색과 콘텐츠를 다루며<br>배운 것들"
+  subtitle: "SEO 운영에서 확인한 문제와 해결 과정, AEO·GEO에 대한 생각을 기록합니다. 콘텐츠 마케터 전우주의 실무 노트입니다."
   primaryButton:
     label: "SEO Note"
     url: "/blog/seo-note/"
@@ -17,7 +17,7 @@ hero:
     - number: "02"
       label: "AEO / GEO Notes"
 latest:
-  label: "Latest Update"
+  label: "최근 기록"
   cta: "글 읽기"
   emptyLabel: "SEO Note"
   emptyTitle: "SEO 콘텐츠를 준비 중입니다."
@@ -31,11 +31,11 @@ sections:
   emptySeoNote: "SEO Note 글이 없습니다."
   emptyAeoGeoNote: "AEO-GEO Note 글이 없습니다."
 quickAccess:
-  kicker: "Quick Access"
+  kicker: "EXPLORE THE NOTES"
   title: "탐색 도구"
   recentTitle: "최근 주제"
-  tagsTitle: "Tags"
-  searchTitle: "Search"
+  tagsTitle: "주제별 태그"
+  searchTitle: "노트 검색"
   searchPlaceholder: "검색어 입력"
   searchButton: "검색"
 ---

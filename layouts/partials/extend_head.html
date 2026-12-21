@@ -3,6 +3,11 @@
 {{- $gtm := site.Params.gtmId | default "" -}}
 {{- $naver := site.Params.naverSiteVerification | default "" -}}
 
+{{- if .IsHome -}}
+{{- $homeStyle := resources.Get "css/home.css" | resources.Minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $homeStyle.RelPermalink }}" integrity="{{ $homeStyle.Data.Integrity }}" crossorigin="anonymous">
+{{- end -}}
+
 {{- if $gsc }}
 <meta name="google-site-verification" content="{{ $gsc }}">
 {{- end }}

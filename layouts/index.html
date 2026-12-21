@@ -42,62 +42,43 @@
         <div class="home-metric-row" aria-label="사이트 요약 지표">
           <div class="home-metric-card">
             <span class="home-metric-value">{{ $postCount }}</span>
-            <span class="home-metric-label">SEO Posts</span>
+            <span class="home-metric-label">개의 노트</span>
           </div>
           <div class="home-metric-card">
             <span class="home-metric-value">{{ $tagCount }}</span>
-            <span class="home-metric-label">Search Tags</span>
+            <span class="home-metric-label">개의 태그</span>
           </div>
         </div>
       </div>
 
       <div class="home-hero-side">
-        <div class="home-visual">
-          <svg viewBox="0 0 420 360" role="img" aria-label="SEO performance illustration">
-            <g class="seo-window">
-              <rect x="56" y="54" width="308" height="220" rx="18"></rect>
-              <path d="M56 104h308"></path>
-              <circle cx="84" cy="80" r="6"></circle>
-              <circle cx="108" cy="80" r="6"></circle>
-              <circle cx="132" cy="80" r="6"></circle>
-            </g>
-
-            <g class="search-bar">
-              <rect x="92" y="128" width="236" height="38" rx="19"></rect>
-              <circle cx="116" cy="147" r="9"></circle>
-              <path d="M123 154l10 10"></path>
-              <path d="M154 147h126"></path>
-            </g>
-
-            <g class="chart">
-              <path d="M98 238h224"></path>
-              <path d="M112 220l42-38 46 24 54-62 54 28"></path>
-              <path d="M286 150l22 22 10-34"></path>
-              <circle cx="154" cy="182" r="6"></circle>
-              <circle cx="200" cy="206" r="6"></circle>
-              <circle cx="254" cy="144" r="6"></circle>
-              <circle cx="308" cy="172" r="6"></circle>
-            </g>
-
-            <g class="keyword-lines">
-              <path d="M96 292h86"></path>
-              <path d="M204 292h120"></path>
-              <path d="M96 318h150"></path>
-              <path d="M270 318h54"></path>
-            </g>
-
-            <g class="rank-badge">
-              <circle cx="324" cy="78" r="30"></circle>
-              <path d="M312 82l10 10 18-26"></path>
-            </g>
-          </svg>
-        </div>
+        <figure class="home-notebook" aria-labelledby="notebook-caption">
+          <figcaption id="notebook-caption">
+            <span>기록하는 주제</span>
+            <span class="notebook-signature">UJU / NOTES</span>
+          </figcaption>
+          <dl class="notebook-topics">
+            <div>
+              <dt><span>01</span> 검색의 구조</dt>
+              <dd>검색 의도 · 인덱싱 · 내부 링크</dd>
+            </div>
+            <div>
+              <dt><span>02</span> 콘텐츠의 역할</dt>
+              <dd>정보 설계 · 콘텐츠 SEO · 현지화</dd>
+            </div>
+            <div>
+              <dt><span>03</span> 변화의 관찰</dt>
+              <dd>GSC / GA4 · AEO / GEO</dd>
+            </div>
+          </dl>
+          <p class="notebook-footnote">실무에서 묻고, 확인하고, 기록합니다.</p>
+        </figure>
         {{- if gt (len $latestPost) 0 -}}
           {{- range $latestPost -}}
           <a class="hero-spotlight" href="{{ .RelPermalink }}">
             <span class="hero-spotlight-label">{{ $latest.label | default "Latest Update" }}</span>
             <h2>{{ .Title }}</h2>
-            <p>{{ .Summary | plainify | truncate 150 }}</p>
+            <p>{{ (.Description | default .Summary) | plainify | truncate 150 }}</p>
             <span class="hero-spotlight-cta">{{ $latest.cta | default "글 읽기" }}</span>
           </a>
           {{- end -}}
@@ -148,9 +129,9 @@
                 {{- end -}}
               </div>
               <div class="home-post-content">
-                <div class="home-post-title">{{ $page.Title }}</div>
-                <div class="home-post-excerpt">{{ $page.Summary | plainify | truncate 84 }}</div>
-                <div class="home-post-meta">{{ $page.Date.Format "2006-01-02" }}</div>
+                <h4 class="home-post-title">{{ $page.Title }}</h4>
+                <p class="home-post-excerpt">{{ ($page.Description | default $page.Summary) | plainify | truncate 110 }}</p>
+                <time class="home-post-meta" datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $page.Date.Format "2006.01.02" }}</time>
               </div>
             </a>
             {{- end -}}
@@ -185,9 +166,9 @@
                 {{- end -}}
               </div>
               <div class="home-post-content">
-                <div class="home-post-title">{{ $page.Title }}</div>
-                <div class="home-post-excerpt">{{ $page.Summary | plainify | truncate 84 }}</div>
-                <div class="home-post-meta">{{ $page.Date.Format "2006-01-02" }}</div>
+                <h4 class="home-post-title">{{ $page.Title }}</h4>
+                <p class="home-post-excerpt">{{ ($page.Description | default $page.Summary) | plainify | truncate 110 }}</p>
+                <time class="home-post-meta" datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $page.Date.Format "2006.01.02" }}</time>
               </div>
             </a>
             {{- end -}}
