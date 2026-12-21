@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">robots.txt and noindex</title>
+  <desc id="desc">robots.txt controls crawling. noindex controls search indexing.</desc>
+  <rect width="1600" height="900" fill="#faf9f6"/>
+  <path d="M150 145h1300" stroke="#45418a" stroke-width="4"/>
+  <g font-family="Arial, sans-serif">
+    <text x="150" y="210" fill="#656861" font-size="25" letter-spacing="5">TECHNICAL SEO / FIELD NOTES</text>
+    <g fill="none" stroke="#dedfd7" stroke-width="3">
+      <rect x="150" y="285" width="610" height="290" rx="8"/>
+      <rect x="840" y="285" width="610" height="290" rx="8"/>
+    </g>
+    <text x="190" y="350" fill="#656861" font-size="24">01 / CRAWLING</text>
+    <text x="190" y="450" fill="#45418a" font-size="62" font-weight="700">robots.txt</text>
+    <text x="190" y="520" fill="#656861" font-size="29">Control crawler access</text>
+    <text x="880" y="350" fill="#656861" font-size="24">02 / INDEXING</text>
+    <text x="880" y="450" fill="#45418a" font-size="62" font-weight="700">noindex</text>
+    <text x="880" y="520" fill="#656861" font-size="29">Exclude a page from Search</text>
+    <text x="150" y="710" fill="#242622" font-size="61" font-weight="700">Crawling and indexing</text>
+    <text x="150" y="780" fill="#656861" font-size="30">Choose the rule that matches the page's purpose.</text>
+  </g>
+</svg>

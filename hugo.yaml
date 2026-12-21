@@ -41,6 +41,8 @@ menu:
 
 
 params:
+  footer:
+    text: "[jujlave@gmail.com](mailto:jujlave@gmail.com)"
   env: production
   description: "SEO 실무 로그와 운영 노트"
   author: "Marketer UJU"
