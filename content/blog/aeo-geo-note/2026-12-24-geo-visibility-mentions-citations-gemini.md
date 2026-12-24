@@ -10,6 +10,10 @@ draft: false
 type: "blog"
 categories: ["aeo-geo-note"]
 tags: ["GEO", "AEO", "Visibility", "Citations", "Gemini", "Profound", "AI 검색"]
+cover:
+  image: "/images/seo-notes/geo-visibility-mentions-citations-gemini.svg"
+  alt: "AI 답변의 브랜드 언급과 출처 링크를 비교하는 Mentions와 Citations 개념도"
+  relative: false
 ---
 
 <p>GEO 툴에서 브랜드 노출을 확인하다 보면 언급과 인용 수치가 서로 다르게 움직이는 경우가 있습니다. 답변에는 브랜드가 자주 등장하는데 공식 사이트는 출처 목록에서 잘 보이지 않기도 합니다. AI별로 나누면 차이가 더 커집니다. 특히 Gemini의 인용 수치가 다른 서비스보다 적게 잡히면, 우리 콘텐츠가 Gemini에서만 제대로 활용되지 않는 것인지 궁금해집니다.</p>

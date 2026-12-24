@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Mentions and Citations</title>
+  <desc id="desc">Two AI answer cards distinguish a brand name mentioned in an answer from a website linked as a source.</desc>
+  <rect width="1600" height="900" fill="#f8f8f5"/>
+  <path d="M180 160h1240" fill="none" stroke="#7678ee" stroke-width="5"/>
+  <g fill="none" stroke="#343595" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="180" y="230" width="560" height="330" rx="24"/>
+    <rect x="860" y="230" width="560" height="330" rx="24"/>
+    <path d="M225 295h220m-220 65h440m-440 65h140m-140 65h340M905 295h220m-220 65h440m-440 65h330"/>
+    <rect x="395" y="393" width="230" height="54" rx="10" fill="#e8e7ff" stroke="#7678ee"/>
+    <rect x="905" y="465" width="260" height="54" rx="10" fill="#e8e7ff" stroke="#7678ee"/>
+    <path d="m1188 491 16 16 35-37" stroke="#7678ee" stroke-width="6"/>
+  </g>
+  <g fill="#343595" font-family="Inter, Arial, sans-serif" font-weight="700">
+    <text x="430" y="429" font-size="30">BRAND</text>
+    <text x="935" y="502" font-size="27">SOURCE URL</text>
+    <text x="180" y="620" font-size="32" letter-spacing="4">MENTIONS</text>
+    <text x="860" y="620" font-size="32" letter-spacing="4">CITATIONS</text>
+  </g>
+  <text x="180" y="750" fill="#343595" font-family="Menlo, Consolas, monospace" font-size="34" letter-spacing="10">GEO METRICS</text>
+  <text x="180" y="815" fill="#07070a" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800">Brand Mentions, Linked Sources</text>
+</svg>
