@@ -60,11 +60,11 @@
           <dl class="notebook-topics">
             <div>
               <dt><span>01</span> SEO</dt>
-              <dd>검색 의도 · 콘텐츠 구조 · 색인 · 내부 링크</dd>
+              <dd>검색 의도 · 콘텐츠 구조 · Indexing · 내부 링크</dd>
             </div>
             <div>
               <dt><span>02</span> GEO&amp;AEO</dt>
-              <dd>생성형 검색 · 답변 최적화 · 출처 인용 · 콘텐츠 신뢰도</dd>
+              <dd>AI Search · 답변 최적화 · Citations · 콘텐츠 신뢰도</dd>
             </div>
           </dl>
           <p class="notebook-footnote">실무에서 묻고, 확인하고, 기록합니다.</p>
@@ -82,7 +82,7 @@
           <div class="hero-spotlight empty">
             <span class="hero-spotlight-label">{{ $latest.emptyLabel | default "SEO Note" }}</span>
             <h2>{{ $latest.emptyTitle | default "SEO 콘텐츠를 준비 중입니다." }}</h2>
-            <p>{{ $latest.emptyText | default "SEO 노트가 추가되면 이 영역에 가장 최근 콘텐츠가 노출됩니다." }}</p>
+            <p>{{ $latest.emptyText | default "SEO 노트를 작성하면 최신 글을 여기에서 볼 수 있습니다." }}</p>
           </div>
         {{- end -}}
       </div>
@@ -95,7 +95,7 @@
     <section class="home-block">
       <div class="home-block-head">
         <div>
-          <h2>{{ $sections.contentTitle | default "전체 SEO 콘텐츠" }}</h2>
+          <h2>{{ $sections.contentTitle | default "전체 노트" }}</h2>
         </div>
         <a class="home-more" href="/blog/seo-note/">{{ $sections.seoNoteMoreLabel | default "SEO Note 보기" }}</a>
       </div>
@@ -181,13 +181,13 @@
       <div class="home-block-head">
         <div>
           <p class="home-panel-kicker">{{ $quickAccess.kicker | default "Quick Access" }}</p>
-          <h2>{{ $quickAccess.title | default "탐색 도구" }}</h2>
+          <h2>{{ $quickAccess.title | default "Explore" }}</h2>
         </div>
       </div>
 
       <div class="home-utility-stack">
         <div class="home-widget">
-          <h3>{{ $quickAccess.recentTitle | default "최근 주제" }}</h3>
+          <h3>{{ $quickAccess.recentTitle | default "최근 글" }}</h3>
           <div class="home-mini-list">
             {{- range $spotlightPosts -}}
             <a href="{{ .RelPermalink }}">
