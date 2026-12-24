@@ -6,7 +6,7 @@ slug: "geo-visibility-mentions-citations-gemini"
 url: "/blog/geo-visibility-mentions-citations-gemini/"
 date: "2026-12-24"
 lastmod: "2026-12-24"
-draft: true
+draft: false
 type: "blog"
 categories: ["aeo-geo-note"]
 tags: ["GEO", "AEO", "Visibility", "Citations", "Gemini", "Profound", "AI 검색"]
