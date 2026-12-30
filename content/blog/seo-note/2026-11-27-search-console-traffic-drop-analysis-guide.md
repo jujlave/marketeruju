@@ -1,9 +1,10 @@
 ---
 title: "검색 유입이 줄었을 때 무엇부터 볼까? Search Console 트래픽 하락 분석 가이드"
-description: "검색 유입이 감소했을 때 Search Console의 클릭·노출·CTR·순위를 비교하고 페이지, 검색어, 국가별로 원인을 좁혀 개선 과제를 정하는 방법을 설명합니다."
+description: "Search Console로 검색 유입 감소를 분석하는 순서와 실제 보고 업무에서 겪은 집계 기준 오류 사례를 정리합니다. 측정 문제와 검색 성과 변화를 구분하는 확인 방법을 설명합니다."
 slug: "search-console-traffic-drop-analysis-guide"
 url: "/blog/search-console-traffic-drop-analysis-guide/"
 date: "2026-11-27"
+lastmod: "2026-12-30"
 draft: false
 type: "blog"
 categories: ["seo-note"]
@@ -25,6 +26,26 @@ cover:
 <p>Search Console 클릭은 유지되는데 GA4의 Google 오가닉 세션만 급감했다면 태그 배포, 동의 설정, 리다이렉트 등 측정에 영향을 주는 변경도 살펴봅니다. 두 지표가 함께 줄었다면 검색 실적의 변화를 더 자세히 확인합니다. 데이터가 아직 집계 중인 최근 날짜와 완료된 날짜를 직접 비교하는 것도 피합니다.</p>
 
 <p>두 도구의 측정 차이와 확인 항목은 Google의 <a href="https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console" target="_blank" rel="noopener">Search Console·Google Analytics 데이터 활용 안내</a>를 참고할 수 있습니다.</p>
+
+<h2>실무 사례: 오가닉 집계에 유료 검색이 함께 들어 있었다</h2>
+
+<p>한 이커머스 프로젝트에서 주간 오가닉 트래픽 보고용 Adobe Analytics 대시보드를 만들 때, 기존 <code>AA Visits from Natural Search</code> 세그먼트에 Paid Search 트래픽이 함께 집계되는 문제를 확인했습니다. 이는 Search Console의 오류나 검색 순위 하락 사례가 아니라, <strong>분석 도구의 오가닉 집계 기준을 점검한 별도 사례</strong>입니다. 업체명과 실제 트래픽 수치는 공개하지 않습니다.</p>
+
+<p>당시에는 기존 세그먼트와 <code>Last Touch Channel</code>, <code>Organic-Search</code> 기준을 비교했습니다. 보고 기준을 변경해 공유하면서 기존 수치와 직접 비교하기 어려운 구간이 생긴다는 점도 함께 정리했습니다. 이처럼 집계 범위가 바뀌면 그래프의 차이를 실제 검색 유입 변화로 바로 설명할 수 없습니다.</p>
+
+<table class="article-table table-stack table-action">
+  <caption>오가닉 보고 기준을 점검한 과정</caption>
+  <thead><tr><th scope="col">단계</th><th scope="col">확인·처리한 내용</th><th scope="col">해석 기준</th></tr></thead>
+  <tbody>
+    <tr><th scope="row" data-label="단계">문제 확인</th><td data-label="확인·처리한 내용">기존 Natural Search 세그먼트에 Paid Search 포함</td><td data-label="해석 기준">보고서의 오가닉 수치를 그대로 검색 성과로 해석하지 않음</td></tr>
+    <tr><th scope="row" data-label="단계">기준 대조</th><td data-label="확인·처리한 내용">기존 세그먼트와 채널 기준의 수치·범위 비교</td><td data-label="해석 기준">서로 다른 정의의 수치인지 먼저 확인</td></tr>
+    <tr><th scope="row" data-label="단계">공유·후속 관리</th><td data-label="확인·처리한 내용">기준을 변경하고 비교 시 주의점을 함께 전달</td><td data-label="해석 기준">기준 변경으로 생긴 차이와 실제 성과 변화를 구분</td></tr>
+  </tbody>
+</table>
+
+<p>별도의 일본 이커머스 보고 업무에서는 데이터 시트마다 필터 조건이 달라 비교 기준이 흔들릴 수 있는 구간도 확인했습니다. Search Console 기준값과 시트 조건을 대조해 주간·월간 보고에 사용할 필터를 통일했습니다. 이 역시 트래픽을 늘린 작업이 아니라 비교 가능한 보고 기준을 정리한 작업입니다.</p>
+
+<p>이 경험 이후 제가 먼저 확인하는 질문은 <strong>“같은 범위의 데이터를 비교하고 있는가?”</strong>입니다. 아래 기간 비교와 페이지별 분석도 지표 정의와 필터가 맞는지 확인한 뒤 진행해야 합니다. 기준 변경에 따른 수치 차이를 유입 회복 성과로 기록하지 않는 것이 중요합니다.</p>
 
 <h2>2. 기간과 검색 조건을 맞춰 비교한다</h2>
 
