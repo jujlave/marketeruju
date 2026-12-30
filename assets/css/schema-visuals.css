@@ -1,0 +1,58 @@
+/* Structured-data diagrams inherit the editorial palette in both themes. */
+.site-inner .post-content .schema-visual {
+  margin: 30px 0;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: 4px;
+  background: var(--surface);
+}
+.site-inner .schema-visual figcaption {
+  margin: 0 0 20px;
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.6;
+  text-align: left;
+}
+.site-inner .post-content .schema-visual p { margin: 0; }
+.site-inner .schema-visual .schema-kicker {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+.site-inner .schema-visual .schema-step {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+}
+.site-inner .schema-visual strong { display: block; font-size: 16px; }
+.site-inner .schema-visual .schema-detail { margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.site-inner .schema-visual .schema-note { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.8; }
+.site-inner .schema-concepts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.site-inner .schema-concepts > div { min-width: 0; padding: 16px; background: var(--surface-2); border-radius: 3px; }
+.site-inner .schema-visual .schema-example { margin-top: 18px; padding: 14px 16px; border-left: 2px solid var(--accent); background: var(--surface-2); font-size: 14px; line-height: 1.8; }
+.site-inner .post-content .schema-stages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; list-style: none; }
+.site-inner .post-content .schema-stages li { min-width: 0; margin: 0; padding: 0 18px; border-left: 1px solid var(--line); }
+.site-inner .post-content .schema-stages li:first-child { padding-left: 0; border-left: 0; }
+.site-inner .schema-stages .schema-status { display: inline-block; margin-top: 14px; padding: 3px 8px; border: 1px solid var(--line); border-radius: 3px; color: var(--accent); font-size: 11px; }
+.site-inner .schema-source { padding: 16px; text-align: center; background: var(--surface-2); }
+.site-inner .schema-branches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 14px; }
+.site-inner .schema-branches > div { padding: 16px; border: 1px solid var(--line); border-radius: 3px; }
+.site-inner .schema-branches .schema-step { margin-bottom: 6px; }
+.site-inner .schema-visual .schema-check { margin-top: 14px; padding: 14px; text-align: center; border: 1px dashed var(--accent); font-size: 13px; }
+@media (max-width: 600px) {
+  .site-inner .post-content .schema-visual { padding: 18px; }
+  .site-inner .schema-concepts,
+  .site-inner .post-content .schema-stages,
+  .site-inner .schema-branches { grid-template-columns: minmax(0, 1fr); }
+  .site-inner .post-content .schema-stages li,
+  .site-inner .post-content .schema-stages li:first-child { padding: 16px 0; border: 0; border-top: 1px solid var(--line); }
+  .site-inner .post-content .schema-stages li:first-child { padding-top: 0; border-top: 0; }
+  .site-inner .post-content .schema-stages li:last-child { padding-bottom: 0; }
+}

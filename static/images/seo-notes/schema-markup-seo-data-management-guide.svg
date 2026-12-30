@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Schema markup: content, vocabulary and format</title>
+  <desc id="desc">Page content is described with Schema.org vocabulary and expressed using Microdata or JSON-LD. Implementation, search appearance and performance are checked separately.</desc>
+  <rect width="1600" height="900" fill="#faf9f6"/>
+  <path d="M150 145h1300" stroke="#45418a" stroke-width="4"/>
+  <g font-family="Arial, sans-serif">
+    <text x="150" y="210" fill="#656861" font-size="25" letter-spacing="5">TECHNICAL SEO / FIELD NOTES</text>
+    <g fill="none" stroke="#dedfd7" stroke-width="3">
+      <rect x="150" y="285" width="390" height="290" rx="8"/>
+      <rect x="605" y="285" width="390" height="290" rx="8"/>
+      <rect x="1060" y="285" width="390" height="290" rx="8"/>
+    </g>
+    <g fill="#656861" font-size="24">
+      <text x="182" y="345">01 / CONTENT</text>
+      <text x="637" y="345">02 / VOCABULARY</text>
+      <text x="1092" y="345">03 / FORMAT</text>
+    </g>
+    <g fill="#45418a" font-size="44" font-weight="700">
+      <text x="182" y="438">Page information</text>
+      <text x="637" y="438">Schema.org</text>
+      <text x="1092" y="418">Microdata</text>
+      <text x="1092" y="475">JSON-LD</text>
+    </g>
+    <g fill="#656861" font-size="25">
+      <text x="182" y="520">Product, article, store</text>
+      <text x="637" y="520">Types and properties</text>
+      <text x="1092" y="530">Markup on the page</text>
+    </g>
+    <g fill="none" stroke="#45418a" stroke-width="3">
+      <path d="M552 430h40m-12-12 12 12-12 12"/>
+      <path d="M1007 430h40m-12-12 12 12-12 12"/>
+    </g>
+    <text x="150" y="710" fill="#242622" font-size="61" font-weight="700">Schema markup for SEO</text>
+    <text x="150" y="780" fill="#656861" font-size="30">Choose the data. Keep it accurate. Measure the result.</text>
+  </g>
+</svg>

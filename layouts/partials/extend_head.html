@@ -11,6 +11,11 @@
 <link rel="stylesheet" href="{{ $dataStyle.RelPermalink }}" integrity="{{ $dataStyle.Data.Integrity }}" crossorigin="anonymous">
 {{- end -}}
 
+{{- if .Params.schemaVisuals -}}
+{{- $schemaStyle := resources.Get "css/schema-visuals.css" | resources.Minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $schemaStyle.RelPermalink }}" integrity="{{ $schemaStyle.Data.Integrity }}" crossorigin="anonymous">
+{{- end -}}
+
 {{- if eq .Type "portfolio" -}}
 {{- $portfolioStyle := resources.Get "css/portfolio.css" | resources.Minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $portfolioStyle.RelPermalink }}" integrity="{{ $portfolioStyle.Data.Integrity }}" crossorigin="anonymous">

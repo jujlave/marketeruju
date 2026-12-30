@@ -1,0 +1,36 @@
+{{- $kind := .Get "kind" -}}
+{{- if eq $kind "concepts" -}}
+<figure class="schema-visual" aria-labelledby="schema-concepts-title">
+  <figcaption id="schema-concepts-title"><span class="schema-kicker">01 / CONCEPTS</span>구조화 데이터·Schema.org·작성 형식의 관계</figcaption>
+  <div class="schema-concepts">
+    <div><span class="schema-step">목적</span><strong>구조화 데이터</strong><p class="schema-detail">페이지의 정보를 정해진 구조로 표현합니다.</p></div>
+    <div><span class="schema-step">어휘</span><strong>Schema.org</strong><p class="schema-detail">상품·조직·글 등 유형과 속성의 이름을 정합니다.</p></div>
+    <div><span class="schema-step">작성 형식</span><strong>Microdata · JSON-LD</strong><p class="schema-detail">같은 의미를 HTML 속성이나 스크립트로 작성합니다. RDFa도 지원됩니다.</p></div>
+  </div>
+  <p class="schema-example">예: ‘이 숫자는 가격이다’ → <code>Offer</code>의 <code>price</code> → Microdata 또는 JSON-LD로 표현</p>
+  <p class="schema-note">개념 관계를 설명한 도식입니다. 작성 형식을 바꾼다고 검색 순위가 자동으로 높아지는 것은 아닙니다.</p>
+</figure>
+{{- else if eq $kind "outcomes" -}}
+<figure class="schema-visual" aria-labelledby="schema-outcomes-title">
+  <figcaption id="schema-outcomes-title"><span class="schema-kicker">02 / CHECKPOINTS</span>정상 적용부터 성과 확인까지, 단계별로 구분한다</figcaption>
+  <ol class="schema-stages">
+    <li><span class="schema-step">01 → 적용 확인</span><strong>데이터가 올바른가?</strong><p class="schema-detail">문법·필수 속성과 실제 본문의 일치 여부를 확인합니다.</p><span class="schema-status">검증 결과</span></li>
+    <li><span class="schema-step">02 → 검색 노출 확인</span><strong>리치 결과에 표시됐는가?</strong><p class="schema-detail">지원 유형과 정책을 충족해도 실제 표시는 Google이 결정합니다.</p><span class="schema-status">노출 자격 ≠ 노출 보장</span></li>
+    <li><span class="schema-step">03 → 성과 확인</span><strong>사용자 행동이 달라졌는가?</strong><p class="schema-detail">노출·클릭·CTR과 전환을 비교하고 순위 등 다른 변화도 살펴봅니다.</p><span class="schema-status">노출 ≠ 성과 개선 보장</span></li>
+  </ol>
+  <p class="schema-note">지원되는 리치 결과를 목표로 할 때의 점검 흐름입니다. 각 단계의 통과가 다음 결과를 보장하지는 않습니다.</p>
+</figure>
+{{- else if eq $kind "management" -}}
+<figure class="schema-visual" aria-labelledby="schema-management-title">
+  <figcaption id="schema-management-title"><span class="schema-kicker">03 / OPERATIONS</span>한 원본에서 화면과 구조화 데이터를 함께 갱신한다</figcaption>
+  <div class="schema-source"><span class="schema-step">원본 데이터</span><strong>CMS · 상품 관리 · 지점 관리 시스템</strong><p class="schema-detail">제목, 작성자, 가격, 재고, 영업시간</p></div>
+  <div class="schema-branches">
+    <div><span class="schema-step">↓ 화면에 출력</span><strong>사용자가 읽는 본문</strong><p class="schema-detail">상품 가격·재고, 글 정보, 매장 안내</p></div>
+    <div><span class="schema-step">↓ 마크업으로 출력</span><strong>검색엔진에 전달하는 데이터</strong><p class="schema-detail">Product · Offer · BlogPosting · LocalBusiness</p></div>
+  </div>
+  <p class="schema-check">↓ 배포 후 대조: 화면의 정보와 마크업의 값이 같은가?</p>
+  <p class="schema-note">권장 관리 구조의 예시입니다. 원본 수정 후 캐시 갱신과 실제 출력까지 확인하고, 불일치는 원본 또는 생성 로직에서 수정합니다.</p>
+</figure>
+{{- else -}}
+  {{- errorf "Unknown schema visual %q in %s" $kind .Position -}}
+{{- end -}}
